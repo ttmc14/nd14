@@ -1,5 +1,5 @@
 rmc-discord-round-notifications-started = Раунд #{ $id } начался: Операция "{ $operation }" на "{ $planet }" на борту "{ $ship }".
-rmc-discord-round-notifications-end = Операция #{ $id } "{ $operation }" на "{ $planet }" завершилась { $result }.
+rmc-discord-round-notifications-end = Операция №{ $id } «{ $operation }» завершилась. Планета: { $planet }. Корабль: { $ship }. Длительность: { $hours } ч { $minutes } мин { $seconds } с.
 rmc-discord-round-notifications-end-duration = Она продлилась { $hours } час, { $minutes } минут, и { $seconds } секунд.
 rmc-discord-round-notifications-end-stats = Всего задействовано: { $marines } морпехов, { $xenos } ксеноморфов, { $survivors } выживших.
 rmc-discord-round-notifications-end-hijack = Борт "{ $ship }": захват { $hijack }.

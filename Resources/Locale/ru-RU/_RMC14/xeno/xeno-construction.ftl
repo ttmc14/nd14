@@ -70,6 +70,23 @@ rmc-xeno-construction-egg-morpher-no-parasites = В морфере яиц нет
 rmc-xeno-construction-egg-morpher-attempt-insert-non-parasite = Вы не можете поместить это в морфер яиц!
 rmc-xeno-construction-egg-morpher-already-full = Этот морфер яиц уже полон!
 rmc-xeno-egg-morpher-return-self = { CAPITALIZE($parasite) } заползает в морфер яиц.
+
+rmc-xeno-remote-structure-removal-title = Дистанционный снос постройки
+rmc-xeno-remote-structure-removal-start-confirm = Начать снос постройки «{ $structure }»?
+rmc-xeno-remote-structure-removal-cancel-confirm = Отменить снос постройки «{ $structure }»?
+rmc-xeno-remote-structure-removal-started = Вы начинаете дистанционный снос постройки «{ $structure }».
+rmc-xeno-remote-structure-removal-cancelled = Вы отменяете снос постройки «{ $structure }».
+rmc-xeno-remote-structure-removal-state-changed = Состояние сноса изменилось. Повторите попытку.
+rmc-xeno-construction-failed-cant-build-resin-hole = Мы чувствуем, что здесь нельзя устроить смоляную яму.
+rmc-xeno-construction-egg-morpher-examine-count = Паразитов внутри: { $cur_paras }/{ $max_paras }.
+rmc-xeno-construction-egg-morpher-examine-next-spawn = Через [bold]{ $time_left }[/bold] с вырастет ещё один паразит.
+rmc-xeno-construction-recovery-node-xeno-examine =
+    { $type ->
+        [Health] Восстанавливает [color=green]здоровье[/color] ксеноморфов рядом.
+        [Plasma] Восполняет [color=cyan]плазму[/color] ксеноморфов рядом.
+       *[other] Восстанавливает [color=red]неизвестный ресурс[/color] ксеноморфов рядом.
+    }
+rmc-xeno-weedbound-examined = Мы чувствуем, что постройка обрушится, если проросшие сквозь неё сорняки исчезнут.
 rmc-xeno-construction-egg-morpher-examine = Внутри: { $cur_paras }/{ $max_paras } паразитов.
 rmc-xeno-construction-recovery-node-heal-target = Мы чувствуем, как тёплая аура окутывает нас.
 rmc-xeno-construction-recovery-node-heal-other = { CAPITALIZE($target) } начинает сиять, когда его окутывает тёплая аура.

@@ -8,4 +8,4 @@ cm-xeno-nest-failed = { $target } нельзя поместить в гнезд�
 cm-xeno-nest-failed-target-resisting = { $target } сопротивляется, повалите его!
 cm-xeno-nest-failed-cant-there = Мы не можем сделать гнездо здесь!
 cm-xeno-nest-failed-cant-already-there = в этом гнезде уже кто-то есть!
-rmc-xeno-nest-failed-dead = Этот носитель мёртв.
+rmc-xeno-nest-failed-dead = Носитель ({ $target }) мёртв. Его уже нельзя закрепить в гнезде.

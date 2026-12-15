@@ -1,7 +1,7 @@
 rmc-flamer-tank-not-potent-enough = Это химическое вещество недостаточно горючее, чтобы его можно было использовать в огнемёте!
 rmc-flamer-tank-not-whitelisted = Этот химикат нельзя использовать в { $tank }.
-rmc-flamer-ignite-first = Сначала нужно зажечь запал с помощью { $key }!
-rmc-flamer-ignite-first-with = Сначала нужно зажечь запал!
+rmc-flamer-ignite-first = Сначала зажгите запал!
+rmc-flamer-ignite-first-with = Сначала зажгите запал клавишей { $key }!
 rmc-flamer-ignite-action-examine = [bold]Нажмите клавишу [color=cyan]уникального действия[/color] (по умолчанию Пробел), чтобы зажечь или погасить запал.[/bold]
 rmc-flamer-refill = Вы дозаправляете { $refilled }.
 rmc-flamer-too-close = Слишком близко к цели!

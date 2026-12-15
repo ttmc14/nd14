@@ -86,7 +86,7 @@ cm-xeno-paralyzing-slash-hit = Мы ввели нейротоксин с ата�
 # Crippling Strike
 cm-xeno-crippling-strike-activate = Наш следующий удар когтями введёт нейротоксин!
 cm-xeno-crippling-strike-expire = Мы ждали слишком долго, наш удар когтями больше не вводит нейротоксин!
-cm-xeno-crippling-strike-hit = Мы значительно усилили нашу атаку и замедлили незнакомца!
+cm-xeno-crippling-strike-hit = Наш усиленный удар замедляет цель: { $target }!
 # Pheromones
 rmc-xeno-pheromones-help =
     Феромоны дают усиление всем ксено в радиусе действия за счет расхода плазмы каждую секунду. Доступные усиления:
@@ -168,37 +168,39 @@ rmc-xeno-defensive-shield-activate-self = Мы закрепляемся и ус�
 rmc-xeno-acid-ball-shoot-self = Мы запускаем в воздух шар из сжатой кислоты!
 rmc-xeno-praetorian-acid-spit-hit-self = Вы чувствуете, как кислота разъедает вашу кожу!
 # Retrieve
-rmc-xeno-not-same-hive = Мы должны выбрать одну из наших сестер!
+rmc-xeno-not-same-hive = Мы должны выбрать сестру из нашего улья!
 rmc-xeno-retrieve-self = Мы не можем притянуть себя!
 rmc-xeno-retrieve-anchored = Этот сородич не может двигаться!
-rmc-xeno-retrieve-too-big = { $target } слишком большая, чтобы достать её стоя!
+rmc-xeno-retrieve-too-big = Нам не подтянуть такую крупную цель ({ $target }), пока она стоит на ногах!
 rmc-xeno-retrieve-dead = { $target } уже мертва!
-rmc-xeno-retrieve-blocked = Мы не можем дотянуться до { $target } нашим смоляным притягивающим крюком!
-rmc-xeno-retrieve-start-self = Мы готовимся запустить нашим смоляной притягивающий крюк в { $target }!
-rmc-xeno-retrieve-start-others = { $user } готовится запустить свой смоляной притягивающий крюк в { $target }!
-rmc-xeno-retrieve-finish-user = Мы перекидываем { $target } через голову при помощи смоляного крюка!
-rmc-xeno-retrieve-finish-target = { CAPITALIZE($user) } притягивает нас!
+rmc-xeno-retrieve-blocked = Смоляной крюк не достаёт до цели: { $target }!
+rmc-xeno-retrieve-start-self = Мы готовимся зацепить смоляным крюком цель: { $target }!
+rmc-xeno-retrieve-start-others = { CAPITALIZE($user) } готовит смоляной крюк. Цель — { $target }!
+rmc-xeno-retrieve-finish-user = Мы перебрасываем { $target } через себя смоляным крюком!
+rmc-xeno-retrieve-finish-self = Мы перебрасываем { $target } через себя смоляным крюком!
+rmc-xeno-retrieve-finish-target = { CAPITALIZE($user) } перебрасывает нас через себя!
+rmc-xeno-retrieve-finish-others = { CAPITALIZE($user) } перебрасывает { $target } через себя!
 # Aid
 rmc-xeno-aid-self = Мы не можем лечить себя!
 rmc-xeno-aid-dead = { $target } уже мертва!
-rmc-xeno-aid-on-fire = Мы не может лечить эту сестру!
+rmc-xeno-aid-on-fire = Мы не можем вылечить эту сестру!
 rmc-xeno-heal-self = Мы лечим { $target }!
 rmc-xeno-heal-target = { CAPITALIZE($target) } лечит нас!
-rmc-xeno-heal-others = { $user } кладёт свои когти на { $target }, и её раны быстро затягиваются!
-rmc-xeno-heal-ailments-self = Мы восстанавливаем { $target }!
-rmc-xeno-heal-ailments-target = { CAPITALIZE($target) } восстанавливаем нас!
-rmc-xeno-heal-ailments-others = { $user } указывает на { $target }, и она судорожно дёргается, восстанавливаясь неестественно быстро!
-rmc-xeno-heal-sisters = Мы должны выбрать одну из наших сестер!
+rmc-xeno-heal-others = { CAPITALIZE($user) } касается когтями цели ({ $target }), и её раны быстро затягиваются!
+rmc-xeno-heal-ailments-self = Мы возвращаем силы сестре: { $target }!
+rmc-xeno-heal-ailments-target = { CAPITALIZE($target) } возвращает нам силы!
+rmc-xeno-heal-ailments-others = { CAPITALIZE($user) } указывает на цель: { $target }. Та вздрагивает и неестественно быстро приходит в себя!
+rmc-xeno-heal-sisters = Мы должны выбрать одну из наших сестёр!
 # Resin Surge
 rmc-xeno-resin-surge-shield-self = Мы устраиваем всплеск смолы вокруг { $target }, делая её на время почти несокрушимой!
 rmc-xeno-resin-surge-shield-others = { CAPITALIZE($xeno) } устраивает всплеск смолы вокруг { $target }, делая её на время почти несокрушимой!
 rmc-xeno-resin-surge-shield-fail = Мы безрезультатно пытаемся устроить всплеск смолы вокруг { $target }, но она уже укреплена. Нам понадобится время, чтобы прийти в себя.
-rmc-xeno-resin-surge-fruit = Мы устраиваем всплеск смолы вокруг { $target }, немного ускоряя его рост!
-rmc-xeno-resin-surge-fruit-fail = { CAPITALIZE($target) } уже созрел. Всплеск смолы ничего не делает.
+rmc-xeno-resin-surge-fruit = Мы направляем всю энергию в плод ({ $target }), чтобы он скорее созрел!
+rmc-xeno-resin-surge-fruit-fail = { CAPITALIZE($target) } уже созрел. Ускорять рост больше незачем.
 rmc-xeno-resin-surge-wall-self = Мы устраиваем всплеск смолы, создавая нестабильную стену!
 rmc-xeno-resin-surge-wall-others = { CAPITALIZE($xeno) } устраивает всплеск смолы, создавая нестабильную стену!
 rmc-xeno-resin-surge-sticky-self = Мы устраиваем всплеск глубокой смолы, создавая участок нестабильной липкой смолы!
-rmc-xeno-resin-surge-see-fail = Мы не видим эту локацию!
+rmc-xeno-resin-surge-see-fail = Мы не видим это место!
 rmc-xeno-resin-surge-sticky-others = { CAPITALIZE($xeno) } устраивает всплеск глубокой смолы, создавая участок нестабильной липкой смолы!
 # Burrow
 rmc-xeno-burrow-down-start = Мы начинаем зарываться в землю.
@@ -219,13 +221,13 @@ rmc-xeno-burrow-move-failure-solid = Мы не можем проложить т�
 rmc-xeno-burrow-move-failure-bad-area = Проложить туннель туда невозможно.
 rmc-xeno-burrow-move-failure-coolown = Мы должны немного подождать, прежде чем сделать это.
 rmc-xeno-burrow-move-finish = Мы проложили туннель к цели.
-rmc-xeno-burrow-failure-space = Мы прокладываем туннели, а не червоточины
+rmc-xeno-burrow-failure-space = Мы умеем рыть туннели, но не пробивать червоточины.
 # For The Hive!
 rmc-xeno-for-the-hive-container = Здесь слишком тесно, чтобы это активировать!
-rmc-xeno-for-the-hive-cancel = Мы устраняем всю нашу взрывчатую кислоту, пока она не воспламенилась.
-rmc-xeno-for-the-hive-activate = Наш желудок начинает скручиваться, готовясь сжать скопившуюся кислоту.
+rmc-xeno-for-the-hive-cancel = Мы избавляемся от взрывоопасной кислоты, прежде чем она успевает воспламениться.
+rmc-xeno-for-the-hive-activate = Наш желудок сводит судорогой, когда он начинает сжимать скопившуюся кислоту.
 rmc-xeno-for-the-hive-announce = ;ЗА УЛЕЙ!!!
-rmc-xeno-for-the-hive-respawn-fail = Вы не можете возродиться!
+rmc-xeno-for-the-hive-respawn-fail = Нам не удалось возродиться!
 rmc-xeno-for-the-hive-respawn-corpse-self = У улья нет ядра! Нам удаётся выбраться из старой оболочки в виде личинки!
 rmc-xeno-for-the-hive-respawn-corpse-others = Из мёртвой оболочки внезапно появляется личинка!
 # Generic Respawn
@@ -235,25 +237,25 @@ rmc-xeno-respawn-corpse-others = Из мёртвой оболочки внеза
 # Apply Salve
 rmc-xeno-apply-salve-target-not-xeno-failure = Цель нельзя вылечить!
 rmc-xeno-apply-salve-target-self-failure = Мы не можем лечить себя нашей собственной смоляной мазью!
-rmc-xeno-apply-salve-target-hostile-failure = { $target_xeno } враждебна к нашему улью!
+rmc-xeno-apply-salve-target-hostile-failure = { CAPITALIZE($target_xeno) } враждует с нашим ульем!
 rmc-xeno-apply-salve-target-too-far-away-failure = Мы не можем нанести нашу смоляную мазь отсюда!
 rmc-xeno-apply-salve-target-dead-failure = { $target_xeno } мертва!
 rmc-xeno-apply-salve-target-on-fire-failure = Сперва { $target_xeno } надо потушить, иначе пламя сожжёт нашу смоляную мазь!
 rmc-xeno-apply-salve-target-full-health-failure = { $target_xeno } уже полностью здорова!
-rmc-xeno-apply-salve-self = Мы срыгиваем наши жизненно важные флюиды и немного плазмы, чтобы создать восстанавливающую мазь из смолы и наложить её на раны { $target_xeno }. Мы чувствуем себя ослабевшими...
+rmc-xeno-apply-salve-self = Мы смешиваем собственные соки с плазмой и покрываем раны цели ({ $target_xeno }) заживляющей смолой. Мы чувствуем слабость…
 rmc-xeno-apply-salve-target = { $healer_xeno } покрывает наши раны восстанавливающей смоляной мазью. Мы чувствуем себя бодрее!
 # Sacrafical Heal
 rmc-xeno-sacrifice-heal-will-respawn = Мы накопили достаточно энергии! Пожертвовав собой, мы возродимся!
 rmc-xeno-sacrifice-heal-target-not-xeno-failure = Цель нельзя вылечить!
 rmc-xeno-sacrifice-heal-target-self-failure = Мы не можем лечить сами себя!
-rmc-xeno-sacrifice-heal-target-hostile-failure = { $target_xeno } враждебен к нашему улью!
+rmc-xeno-sacrifice-heal-target-hostile-failure = { CAPITALIZE($target_xeno) } враждует с нашим ульем!
 rmc-xeno-sacrifice-heal-target-low-level-failure = Это было бы пустой тратой...
 rmc-xeno-sacrifice-heal-target-too-far-away-failure = Мы должны быть ближе к { $target_xeno }.
 rmc-xeno-sacrifice-heal-target-dead-failure = { $target_xeno } мёртв!
 rmc-xeno-sacrifice-heal-target-full-health-failure = { $target_xeno } уже полностью здоров!
 rmc-xeno-sacrifice-heal-target-announcement = { $healer_xeno } жертвует собой, чтобы излечить { $target_xeno }!
 rmc-xeno-sacrifice-heal-announce = ;НАШ СОРОДИЧ НЕ УМРЕТ!!!
-rmc-xeno-sacrifice-heal-target-enviorment = { $healer_xeno } взрывается потоком восстанавливающей смоляной мази, покрывая ей { $target_xeno }!
+rmc-xeno-sacrifice-heal-target-enviorment = { CAPITALIZE($healer_xeno) } взрывается, и заживляющая смола покрывает цель: { $target_xeno }!
 # Dodge
 rmc-xeno-dodge-self = Теперь мы можем пробираться сквозь врагов!
 rmc-xeno-dodge-end = Мы больше не можем пробираться сквозь врагов!
@@ -316,7 +318,7 @@ rmc-xeno-headbite-hit-self = Мы пронзаем голову { $target } на
 rmc-xeno-headbite-hit-others = { $xeno } пронзает голову { $target } своей внутренней челюстью!
 # Produce Eggs
 rmc-xeno-produce-eggs-no-plasma = У нас недостаточно плазмы для формирования яиц.
-rmc-xeno-produce-eggs-new-egg = Мы создаём яйцо. Теперь удерживаем: { $cureggs } / { $maxeggs }.
+rmc-xeno-produce-eggs-new-egg = Мы производим яйцо. Запас яиц: { $cur_eggs }/{ $max_eggs }.
 rmc-xeno-produce-eggs-start = Мы начинаем формировать яйца.
 # Eggsac Passive
 rmc-xeno-sustain-egg-decaying = Мы можем поддерживать только { $max } яиц на сорняках улья! Наше старейшее яйцо быстро слабеет и разрушается.
@@ -361,3 +363,107 @@ rmc-destroy-cant-area = Мы не можем прыгнуть в эту обла
 rmc-xeno-queen-eye-no-weeds = Мы не можем переместить взгляд туда, там нет сорняков!
 rmc-xeno-queen-eye-expand-weeds-name = Расширить сорняки (50)
 rmc-xeno-queen-eye-expand-weeds-desc = Расширить существующие сорняки или превратить тайл с сорняками в узел.
+
+# Психическая связь
+rmc-xeno-psychic-whisper-message = Что прошептать цели «{ $target }»?
+rmc-xeno-psychic-whisper-sent = Мы передаём шёпот цели «{ $target }».
+rmc-xeno-psychic-target-unknown = неизвестный разум
+rmc-xeno-psychic-radiance-message = Какую мысль передать всем поблизости?
+rmc-xeno-psychic-radiance-no-targets = Вокруг нас нет никого, кто мог бы услышать наши мысли.
+rmc-xeno-psychic-radiance-sent = Мы передаём мысль ближайшим разумам. Получателей: { $count }.
+rmc-xeno-psychic-give-order-message = Какой приказ передать цели «{ $target }»?
+rmc-xeno-psychic-give-order-sent = Мы отдаём приказ цели «{ $target }».
+rmc-xeno-psychic-target-invalid = Этот разум больше недосягаем для нас.
+rmc-xeno-psychic-message-xeno = [color=#921992][font size=14][bold]Голос ({ $queen }) звучит у вас в голове:[/bold] «{ $message }»[/font][/color]
+rmc-xeno-psychic-message-alien = [color=#921992][font size=14][bold]В вашей голове звучит чужой голос:[/bold] «{ $message }»[/font][/color]
+rmc-xeno-psychic-message-order = [color=#921992][font size=14][bold]{ $queen } приказывает вам:[/bold] «{ $message }»[/font][/color]
+rmc-xeno-psychic-ghost-whisper = [color=#921992][font size=14][bold]Психический шёпот ({ $queen } → { $target }):[/bold] «{ $message }»[/font][/color]
+rmc-xeno-psychic-ghost-radiance = [color=#921992][font size=14][bold]Психическая передача ({ $queen }, получателей: { $count }):[/bold] «{ $message }»[/font][/color]
+rmc-xeno-psychic-ghost-order = [color=#921992][font size=14][bold]Психический приказ ({ $queen } → { $target }):[/bold] «{ $message }»[/font][/color]
+
+rmc-xeno-build-mark-cleared = Мы снимаем отсюда метку строительства.
+
+# Эволюция
+rmc-xeno-evolution-failed-marines-dropped = Носители с неба уже высадились. Теперь мы не можем принять эту форму.
+rmc-xeno-evolution-failed-queen-exists = У улья уже есть Королева!
+rmc-xeno-evolution-failed-queen-requirement-minutes = Мы ещё не доказали, что достойны возглавить улей. Если никто не откликнется, через { $minutes } мин { $seconds } с на зов сможет ответить любая сестра.
+rmc-xeno-evolution-failed-queen-requirement-seconds = Мы ещё не доказали, что достойны возглавить улей. Если никто не откликнется, через { $seconds } с на зов сможет ответить любая сестра.
+rmc-xeno-evolution-failed-not-enough-points = Нам нужно больше материала для эволюции.
+rmc-xeno-evolution-raffle-entered = Мы подали заявку на касту «{ $caste }». Когда освободится место, улей сделает выбор.
+rmc-xeno-evolution-raffle-won = Улей выбрал нас!
+rmc-xeno-evolution-raffle-grace-health = Место освободилось для нас, но сначала нужно полностью восстановить здоровье! У нас { $seconds } с.
+rmc-xeno-evolution-raffle-grace-location = Место освободилось для нас, но здесь нельзя эволюционировать! У нас { $seconds } с.
+rmc-xeno-evolution-raffle-grace-weeds = Место освободилось для нас. Перейдите на сорняки! У нас { $seconds } с.
+rmc-xeno-evolution-raffle-missed = Мы не успели подготовиться. Улей отдаёт это место другой сестре, но мы остаёмся в розыгрыше.
+rmc-xeno-evolution-raffle-out-of-line = Эта каста больше недоступна нашей линии эволюции. Мы выбываем из розыгрыша.
+rmc-xeno-evolution-raffle-left-changed = Из нашей новой формы нельзя перейти в эту касту. Мы выбываем из розыгрыша.
+rmc-xeno-evolution-raffle-left-closed = Улей выбрал другую сестру. Теперь нам нужно эволюционировать обычным способом.
+rmc-xeno-evolution-raffle-left-crit = Мы слишком тяжело ранены и выбываем из розыгрыша.
+rmc-xeno-evolution-raffle-progress = { $name } — { $progress }/{ $cost }
+rmc-xeno-evolution-tab-evolve = Эволюция
+rmc-xeno-evolution-tab-raffle = Розыгрыш мест
+
+# Ловушки и кислотные мины
+rmc-xeno-insight-empower = Мы достаточно изучили добычу. Следующая «Установка ловушек» будет усилена!
+rmc-xeno-deploy-traps-self = Мы внезапно выставляем ряд ловушек!
+rmc-xeno-deploy-traps-others = Сапёр внезапно выставляет ряд ловушек!
+rmc-xeno-deploy-traps-empower = Мы задействовали резервы. Следующая кислотная мина будет сильнее!
+rmc-xeno-deploy-traps-range-fail = Цель слишком далеко!
+rmc-xeno-deploy-traps-see-fail = Что-то преграждает нам путь!
+rmc-xeno-acid-mine-self = Мы подрываем скрытую мину!
+rmc-xeno-acid-mine-others = Сапёр подрывает скрытую мину!
+rmc-xeno-acid-mine-range-fail = Цель слишком далеко!
+rmc-xeno-acid-mine-see-fail = Что-то преграждает нам путь!
+rmc-xeno-adrenaline-surge-ready = Запас адреналина восстановился. Ускорение снова может сработать.
+rmc-xeno-adrenaline-surge-start = Прилив адреналина ускоряет вас!
+cm-xeno-fortify-cant-vehicle = Машина мешает нам укрепиться!
+
+# Кислотный пролом
+rmc-acid-hole-too-large-non-xeno = Вы слишком велики, чтобы протиснуться в этот пролом.
+rmc-acid-hole-entrance-blocked = Что-то перекрывает пролом с этой стороны.
+rmc-acid-hole-repair-requires-nailgun = Чтобы заделать пролом, нужен гвоздомёт.
+rmc-acid-hole-throw-start-self = Вы готовитесь бросить «{ $thrown }» через «{ $hole }».
+rmc-acid-hole-throw-start-others = { $user } готовится бросить «{ $thrown }» через «{ $hole }».
+rmc-acid-hole-throw-self = Вы бросаете «{ $thrown }» через «{ $hole }».
+rmc-acid-hole-throw-others = { $user } бросает «{ $thrown }» через «{ $hole }».
+
+rmc-xeno-pheromones-already = Мы уже выделяем такие феромоны: { $pheromones }!
+rmc-alert-xeno-crest-lowered = Гребень опущен
+rmc-alert-xeno-crest-lowered-desc = Броня [color=green]усилена[/color], скорость передвижения [color=red]снижена[/color].
+cm-xeno-ovipositor-vehicle = Мы не можем прикрепиться к яйцекладу внутри машины!
+rmc-xeno-retrieve-egg-fill = Мы начинаем переносить паразитов из яиц в «{ $morpher }».
+rmc-xeno-retrieve-egg-fill-finish = Мы перенесли паразитов из яиц в «{ $morpher }». Осталось яиц: { $cur_eggs }/{ $max_eggs }.
+rmc-xeno-throw-parasite-empty = Мы забираем паразитов из «{ $morpher }» в свой запас. Теперь их { $cur_parasites }/{ $max_parasites }.
+rmc-xeno-throw-parasite-empty-on-fire = Если коснуться «{ $morpher }» в огне, паразиты внутри сгорят!
+rmc-xeno-throw-parasite-throw-cooldown = Нужно подождать, прежде чем бросить следующего паразита.
+rmc-xeno-throw-parasite-retrieve-cooldown = Нужно подождать, прежде чем достать следующего паразита.
+rmc-xeno-parasite-drop-cooldown = Нужно подождать, прежде чем выпустить следующего паразита.
+rmc-xeno-dodge-end-manual = Мы заканчиваем танец досрочно!
+rmc-xeno-weeds-no-nearby-node = Сорняки должны быть ближе!
+rmc-xeno-swift-steps-self = Мы едва уворачиваемся от снаряда «{ $bullet }»!
+rmc-xeno-swift-steps-others = { CAPITALIZE($user) } отскакивает в сторону, уворачиваясь от снаряда «{ $bullet }»!
+
+# Кровавая Королева и её выводок
+rmc-xeno-marked-critical-apply = По спине пробегает холодок. Следующими можете стать вы…
+rmc-xeno-marked-critical-disappear = Вы успокаиваетесь и приходите в себя.
+rmc-xeno-marked-critical-consumed = От удара вы приходите в себя!
+rmc-xeno-massacre-no-targets = Здесь нет трупов, которые можно растерзать!
+rmc-xeno-massacre-start-self = Мы начинаем терзать тела!
+rmc-xeno-massacre-start-others = { CAPITALIZE($user) } начинает терзать лежащие рядом тела!
+rmc-xeno-massacre-end-self = Мы разрываем тела на части!
+rmc-xeno-massacre-end-others = { CAPITALIZE($user) } разрывает лежащие рядом тела на части!
+rmc-xeno-blood-drain-target = { CAPITALIZE($user) } вгрызается в вас!
+rmc-xeno-blood-drain-no-blood = В цели «{ $target }» не осталось крови!
+rmc-xeno-blood-drain-bad-blood = У цели «{ $target }» отвратительная кровь!
+rmc-xeno-blood-drain-infected-blood = В цели «{ $target }» течёт кровь сестры!
+rmc-xeno-blood-drain-pull = Нужно взять цель «{ $target }» в захват, чтобы выпить кровь!
+rmc-xeno-blood-drain-down = Чтобы выпить кровь, нужно прижать цель «{ $target }» к земле!
+rmc-xeno-paratoxin-slashes-apply =
+    { $number ->
+        [one] Наш следующий удар нанесёт паратоксин!
+        [few] Следующие { $number } удара нанесут паратоксин!
+       *[other] Следующие { $number } ударов нанесут паратоксин!
+    }
+rmc-xeno-paratoxin-slashes-expire = Мы слишком долго ждали. Наши удары больше не наносят паратоксин!
+rmc-xeno-catalytic-tail-stab-buff = На короткое время мы стали быстрее, а наш панцирь — прочнее!
+rmc-xeno-catalytic-tail-stab-buff-expire = Мы чувствуем, как ускорение и усиление панциря исчезают!

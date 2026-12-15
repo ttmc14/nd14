@@ -13,9 +13,9 @@ rmc-xeno-parasite-announce-infect = Мы чувствуем, что { $xeno } з
 rmc-xeno-parasite-player-pickup = { CAPITALIZE($parasite) } справится сама!
 rmc-xeno-parasite-nonplayer-pull = Если мы потянем { $parasite }, это может ей навредить!
 # Parasite AI state messages
-rmc-xeno-parasite-ai-active = Она бодрствует.
-rmc-xeno-parasite-ai-idle = Она отдыхает.
-rmc-xeno-parasite-ai-dying = [color=red]Она должна вернуться в безопасное место![/color]
+rmc-xeno-parasite-ai-active = { CAPITALIZE($parasite) }, похоже, бодрствует.
+rmc-xeno-parasite-ai-idle = { CAPITALIZE($parasite) } отдыхает.
+rmc-xeno-parasite-ai-dying = [color=red]Паразиту ({ $parasite }) нужно вернуться в безопасное место![/color]
 rmc-xeno-parasite-ai-eaten = { CAPITALIZE($parasite) } яростно пожирается другими паразитами-каннибалами!
 # Throw action messages
 rmc-xeno-throw-parasite-current = Паразитов: { $cur_paras }/{ $max_paras }

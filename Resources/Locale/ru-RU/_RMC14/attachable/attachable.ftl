@@ -46,7 +46,7 @@ rmc-attachable-examine-ranged-recoil = [color={ $colour }]{ $sign }{ $recoil }[/
 rmc-attachable-examine-ranged-damage = [color={ $colour }]{ $sign }{ $damage }[/color] к множителю урона.
 rmc-attachable-examine-ranged-projectile-speed = [color={ $colour }]{ $sign }{ $projectileSpeed }[/color] к скорости снаряда.
 rmc-attachable-examine-ranged-damage-falloff = [color={ $colour }]{ $sign }{ $falloff }[/color] к падению урона.
-rmc-attachable-examine-ranged-range = [color={ $colour }]{ $sign }{ $range }[/color] к дальности полёта снаряда.
+rmc-attachable-examine-ranged-range = [color={ $colour }]{ $sign }{ $falloff }[/color] к дальности полёта снаряда.
 rmc-attachable-examine-ranged-projectile-stun-duration = [color={ $colour }]{ $sign }{ $stunDurationMult }[/color] к длительности оглушения.
 rmc-attachable-examine-melee-damage = [color={ $colour }]{ $sign }{ $damage }[/color] к урону в ближнем бою.
 rmc-attachable-examine-size = [color={ $colour }]{ $sign }{ $size }[/color] к размеру предмета.

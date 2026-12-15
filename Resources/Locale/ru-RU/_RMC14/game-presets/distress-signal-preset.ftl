@@ -22,7 +22,7 @@ rmc-distress-signal-fallen =
     { $fallen }
 cm-distress-signal-medals = Вручённые медали:
 cm-distress-signal-jellies = Вручённое королевское желе:
-rmc-distress-signal-got-medal = { $receiver } награждается медалью «{ $award }»: «{ $awardDescription }»
+rmc-distress-signal-got-medal = { $giver } вручает награду «{ $award }». Получатель: { $receiver }. Основание: «{ $awardDescription }».
 rmc-distress-signal-got-jelly = { $receiver } получает { $award }: «{ $awardDescription }» от { $giver }
 rmc-distress-signal-ares-online = ARES. Система активна. Доброе утро, морпехи.
 rmc-distress-signal-bioscan-complete = Биосканирование завершено. Неизвестных форм жизни не обнаружено.

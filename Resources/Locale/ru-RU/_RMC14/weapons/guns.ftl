@@ -1,4 +1,4 @@
-cm-gun-unskilled = Похоже, вы не знаете как использовать { $gun }
+cm-gun-unskilled = Похоже, вы не умеете пользоваться оружием «{ $gun }».
 cm-gun-no-ammo-message = У вас не осталось боеприпасов!
 cm-gun-use-delay =
     Вам нужно выждать { $seconds } { $seconds ->
@@ -6,16 +6,16 @@ cm-gun-use-delay =
         [few] секунды
        *[other] секунд
     } перед следующим выстрелом!
-cm-gun-pump-examine = [bold]Нажмите вашу клавишу [color=cyan]уникального действия[/color] (Пробел по умолчанию) чтобы передёрнуть цевьё перед выстрелом.[/bold]
+cm-gun-pump-examine = [bold]Нажмите клавишу [color=cyan]уникального действия[/color] (по умолчанию — пробел), чтобы передёрнуть цевьё перед выстрелом.[/bold]
 cm-gun-pump-first-with = Сначала вам нужно передёрнуть цевьё при помощи { $key }!
 cm-gun-pump-first = Сначала вам нужно передёрнуть цевьё!
 rmc-breech-loaded-open-shoot-attempt = Сначала вам нужно закрыть затвор!
 rmc-breech-loaded-not-ready-to-shoot = Сначала вам нужно открыть и закрыть затвор!
 rmc-breech-loaded-closed-load-attempt = Сначала вам нужно открыть затвор!
 rmc-breech-loaded-closed-extract-attempt = Сначала вам нужно открыть затвор!
-rmc-breech-loaded-toggle-attempt-cooldown = Вы должны подождать перед тем как снова { $action } затвор!
-rmc-breech-loaded-open = открывать
-rmc-breech-loaded-close = закрывать
+rmc-breech-loaded-toggle-attempt-cooldown = Подождите, прежде чем снова { $action } затвор!
+rmc-breech-loaded-open = открыть
+rmc-breech-loaded-close = закрыть
 rmc-wield-use-delay =
     Вам нужно подождать { $seconds } { $seconds ->
         [one] секунду
@@ -28,8 +28,8 @@ rmc-shoot-use-delay =
         [few] секунды
        *[other] секунд
     } перед тем, как вы сможете выстрелить из { $wieldable }!
-rmc-shoot-harness-required = Нужна упряжь
-rmc-wear-smart-gun-required = Чтобы надеть их, вы должны быть оснащены смартганом.
+rmc-shoot-harness-required = Для стрельбы нужна обвязка.
+rmc-wear-smart-gun-required = Чтобы надеть это снаряжение, сначала экипируйте смартган.
 rmc-gun-arc-blocked = Вы не можете стрелять за пределами сектора обстрела оружия.
 rmc-shoot-id-lock-unauthorized = Спусковой крючок заблокирован. Неавторизованный пользователь.
 rmc-id-lock-unauthorized = Действие запрещено. Неавторизованный пользователь.
@@ -40,7 +40,7 @@ rmc-id-lock-color-unauthorized = red
 rmc-id-lock-color-authorized = chartreuse
 rmc-id-lock-toggle-on = заблокировали
 rmc-id-lock-toggle-off = разблокировали
-rmc-iff-toggle = Вы { $action } систему "свой-чужой" на { $gun }.
+rmc-iff-toggle = Вы { $action } распознавание «свой — чужой» на оружии «{ $gun }».
 rmc-iff-toggle-off = отключаете
 rmc-iff-toggle-on = включаете
 rmc-revolver-spin = Вы вращаете барабан.
@@ -53,19 +53,19 @@ rmc-examine-text-shots-to-max-scatter =
         [few] выстрела
        *[other] выстрелов
     }[/color].
-rmc-examine-text-iff = [color=cyan]Это оружие будет игнорировать и стрелять мимо союзников![/color]
+rmc-examine-text-iff = [color=cyan]Оружие распознаёт союзников, и выстрелы проходят мимо них![/color]
 rmc-examine-text-id-lock-no-user = [color=chartreuse]Оно не зарегистрировано. Поднимите его, чтобы зарегистрировать себя в качестве владельца.[/color]
 rmc-examine-text-id-lock = [color=chartreuse]Оно зарегистрировано на [/color][color={ $color }]{ $name }[/color][color=chartreuse].[/color]
 rmc-examine-text-id-lock-unlocked = [color=chartreuse]Оно зарегистрировано на [/color][color={ $color }]{ $name }[/color][color=chartreuse], но ограничения на огонь сняты.[/color]
 rmc-examine-text-execute = [color=red]Это оружие можно использовать для казни при наличии должного навыка![/color]
-rmc-gun-rack-examine = [bold]Нажмите вашу клавишу [color=cyan]уникального действия[/color] (Пробел по умолчанию) чтобы передёрнуть затвор перед выстрелом.[/bold]
+rmc-gun-rack-examine = [bold]Нажмите клавишу [color=cyan]уникального действия[/color] (по умолчанию — пробел), чтобы передёрнуть затвор перед выстрелом.[/bold]
 rmc-gun-rack-first-with = Сначала вам нужно передёрнуть затвор оружия при помощи { $key }!
 rmc-gun-rack-first = Сначала вам нужно передёрнуть затвор оружия!
 rmc-assisted-reload-fail-angle = Вы должны стоять позади { $target }, чтобы перезарядить { POSS-ADJ($target) } оружие!
 rmc-assisted-reload-fail-full = { CAPITALIZE(POSS-ADJ($target)) } { $weapon } уже заряжен.
 rmc-assisted-reload-fail-mismatch = { CAPITALIZE($ammo) } нельзя зарядить в { $weapon }!
-rmc-assisted-reload-start-user = Вы начинаете перезаряжать { $weapon } { $target }! Стойте на месте...
-rmc-assisted-reload-start-target = { $reloader } начинает заряжать { $ammo } в ваш { $weapon }! Стойте на месте...
+rmc-assisted-reload-start-user = Вы помогаете перезарядить «{ $weapon }». Стрелок — { $target }. Не двигайтесь…
+rmc-assisted-reload-start-target = { CAPITALIZE($reloader) } начинает заряжать «{ $ammo }» в ваше оружие «{ $weapon }». Не двигайтесь…
 rmc-gun-stacks-hit-single = В яблочко!
 rmc-gun-stacks-hit-multiple =
     В яблочко! { $hits } { $hits ->

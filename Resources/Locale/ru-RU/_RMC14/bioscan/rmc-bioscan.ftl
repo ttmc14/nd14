@@ -29,17 +29,18 @@ rmc-bioscan-ares =
 rmc-bioscan-xeno-announcement = [color=#318850][font size=14][bold]Королева-мать достигает вашего сознания из далёких миров.
     { $message }[/bold][/font][/color]
 rmc-bioscan-xeno =
-    Моим детям и их Королеве: Я чувствую { $onShip ->
-        [0] отсутствие носителей
-        [1] одного носителя
-       *[other] примерно { $onShip } носителей
-    } в металлическом улье{ $shipLocation ->
-        [none] { "" }
-       *[other] , в том числе около места { $shipLocation },
-    } и { $onPlanet ->
-        [0] отсутствие носителей
-       *[other] { $onPlanet }
-    }, рассеянных по разным местам{ $planetLocation ->
+    Моим детям и их королеве. В металлическом улье я { $onShip ->
+        [0] не чувствую ни одного носителя
+        [one] чувствую примерно { $onShip } носителя
+       *[other] чувствую примерно { $onShip } носителей
+    }{ $shipLocation ->
         [none] .
-       *[other] , в том числе около { $planetLocation }
+       *[other] , в том числе рядом с местом «{ $shipLocation }».
+    } На планете я { $onPlanet ->
+        [0] не чувствую ни одного носителя
+        [one] чувствую { $onPlanet } носителя
+       *[other] чувствую { $onPlanet } носителей
+    }{ $planetLocation ->
+        [none] .
+       *[other] , в том числе рядом с местом «{ $planetLocation }».
     }
