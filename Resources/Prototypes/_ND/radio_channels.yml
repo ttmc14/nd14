@@ -1,0 +1,23 @@
+- type: radioChannel
+  id: NDVZ1Kluch
+  name: ВЗ1
+  keycode: "1"
+  frequency: 126
+  color: "#d60d0d"
+  longRange: true
+
+- type: radioChannel
+  id: NDVZ2Kluch
+  name: ВЗ2
+  keycode: "2"
+  frequency: 175
+  color: "#f7f011"
+  longRange: true
+
+- type: radioChannel
+  id: NDVZ3Kluch
+  name: ВЗ3
+  keycode: "3"
+  frequency: 145
+  color: "#0f3b0b"
+  longRange: true

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "size": {
+    "x": 16,
+    "y": 16
+  },
+    "states": [
+    {
+      "name": "spp_cgb"
+    },
+    {
+      "name": "spp_snip"
+    },
+    {
+      "name": "spp_truba"
+    },
+    {
+      "name": "spp_lid"
+    },
+    {
+      "name": "spp_navod"
+    },
+    {
+      "name": "spp_zar"
+    },
+    {
+      "name": "spp_razv"
+    },
+    {
+      "name": "spp_tnk"
+    },
+    {
+      "name": "cbm_cog"
+    },
+    {
+      "name": "cbm_sl"
+    },
+    {
+      "name": "cbm_str"
+    },
+    {
+      "name": "cbm_med"
+    },
+    {
+      "name": "cbm_inz"
+    },
+    {
+      "name": "cbm_spec"
+    },
+    {
+      "name": "cbm_smart"
+    },
+    {
+      "name": "cbm_prok"
+    },
+    {
+      "name": "cbm_judge"
+    },
+    {
+      "name": "cbm_zek"
+    },
+    {
+      "name": "cbm_adv"
+    },
+    {
+      "name": "cbm_pristavL"
+    },
+    {
+      "name": "cbm_pristav"
+    },
+    {
+      "name": "cbm_witness"
+    },
+    {
+      "name": "adm_sec"
+    },
+    {
+      "name": "adm"
+    },
+    {
+      "name": "janitor"
+    },
+    {
+      "name": "paramed"
+    },
+    {
+      "name": "ing"
+    }
+  ]
+}
