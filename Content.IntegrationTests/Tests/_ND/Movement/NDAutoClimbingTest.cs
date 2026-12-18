@@ -1,6 +1,6 @@
 #nullable enable
 using Content.IntegrationTests.Tests.Movement;
-using Content.Server._ND.Movement;
+using Content.Shared._ND.Movement;
 using Robust.Shared.Input;
 using Robust.Shared.Maths;
 using ClimbingComponent = Content.Shared.Climbing.Components.ClimbingComponent;
@@ -48,6 +48,9 @@ public sealed class NDAutoClimbingTest : MovementTest
         await SetMovementKey(DirectionFlag.East, BoundKeyState.Down);
         await RunSeconds(0.5f);
         Assert.That(climbing.DoAfter, Is.Not.Null);
+        // ClimbingComponent.DoAfter is not replicated. Only a local TryClimb can set it.
+        var clientClimbing = CEntMan.GetComponent<ClimbingComponent>(ToClient(Player));
+        Assert.That(clientClimbing.DoAfter?.Index, Is.EqualTo(climbing.DoAfter?.Index));
 
         await SetMovementKey(DirectionFlag.East, BoundKeyState.Up);
         await RunSeconds(2f);

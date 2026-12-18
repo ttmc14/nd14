@@ -4,18 +4,24 @@ using Content.Shared.Climbing.Systems;
 using Content.Shared.DoAfter;
 using Content.Shared.Movement.Components;
 using Content.Shared.Tag;
+using Robust.Shared.Network;
 using Robust.Shared.Physics;
 using Robust.Shared.Physics.Systems;
+using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Timing;
 
-namespace Content.Server._ND.Movement;
+namespace Content.Shared._ND.Movement;
 
 public sealed partial class NDAutoClimbSystem : EntitySystem
 {
     [Dependency] private ClimbSystem _climb = default!;
     [Dependency] private SharedDoAfterSystem _doAfter = default!;
+    [Dependency] private INetManager _net = default!;
+    [Dependency] private ISharedPlayerManager _player = default!;
     [Dependency] private SharedPhysicsSystem _physics = default!;
     [Dependency] private TagSystem _tags = default!;
+    [Dependency] private IGameTiming _timing = default!;
 
     private static readonly ProtoId<TagPrototype> Platform = "Platform";
     private static readonly ProtoId<TagPrototype> WindowFrame = "WindowFrame";
@@ -28,16 +34,17 @@ public sealed partial class NDAutoClimbSystem : EntitySystem
 
     private void OnShutdown(EntityUid uid, NDAutoClimbComponent component, ComponentShutdown args)
     {
-        StopAttempt(component);
+        if (!_timing.ApplyingState && (_net.IsServer || uid == _player.LocalEntity))
+            StopAttempt(uid, component);
     }
 
-    private void StopAttempt(NDAutoClimbComponent component)
+    private void StopAttempt(EntityUid uid, NDAutoClimbComponent component)
     {
-        if (_doAfter.IsRunning(component.Action))
-            _doAfter.Cancel(component.Action);
+        if (component.ActionIndex is { } index && _doAfter.IsRunning(uid, index))
+            _doAfter.Cancel(uid, index);
 
         component.Target = null;
-        component.Action = null;
+        component.ActionIndex = null;
     }
 
     public override void Update(float frameTime)
@@ -45,6 +52,9 @@ public sealed partial class NDAutoClimbSystem : EntitySystem
         var query = EntityQueryEnumerator<NDAutoClimbComponent, InputMoverComponent, ClimbingComponent, FixturesComponent>();
         while (query.MoveNext(out var uid, out var autoClimb, out var input, out var climbing, out var fixtures))
         {
+            if (_net.IsClient && uid != _player.LocalEntity)
+                continue;
+
             var target = input.CanMove && input.HasDirectionalMovement && climbing.CanClimb && !climbing.IsClimbing
                 ? FindObstacle(uid, fixtures, input.WishDir)
                 : null;
@@ -52,12 +62,15 @@ public sealed partial class NDAutoClimbSystem : EntitySystem
             if (autoClimb.Target == target)
                 continue;
 
-            StopAttempt(autoClimb);
-            if (target is not { } obstacle || _doAfter.IsRunning(climbing.DoAfter))
-                continue;
+            StopAttempt(uid, autoClimb);
+            if (target is { } obstacle && !_doAfter.IsRunning(climbing.DoAfter))
+            {
+                autoClimb.Target = obstacle;
+                if (_climb.TryClimb(uid, uid, obstacle, out var action, climbing: climbing))
+                    autoClimb.ActionIndex = action?.Index;
+            }
 
-            autoClimb.Target = obstacle;
-            _climb.TryClimb(uid, uid, obstacle, out autoClimb.Action, climbing: climbing);
+            Dirty(uid, autoClimb);
         }
     }
 
