@@ -6,12 +6,11 @@ using Content.Shared.Movement.Components;
 using Content.Shared.Tag;
 using Robust.Shared.Physics;
 using Robust.Shared.Physics.Systems;
-using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 
-namespace Content.Server._RMC14.Movement;
+namespace Content.Server._ND.Movement;
 
-public sealed partial class RMCAutoClimbSystem : EntitySystem
+public sealed partial class NDAutoClimbSystem : EntitySystem
 {
     [Dependency] private ClimbSystem _climb = default!;
     [Dependency] private SharedDoAfterSystem _doAfter = default!;
@@ -21,44 +20,44 @@ public sealed partial class RMCAutoClimbSystem : EntitySystem
     private static readonly ProtoId<TagPrototype> Platform = "Platform";
     private static readonly ProtoId<TagPrototype> WindowFrame = "WindowFrame";
 
-    // One attempt per continuous push, including rejected or interrupted climbs.
-    private readonly Dictionary<EntityUid, (EntityUid Target, DoAfterId? Action)> _attempts = new();
-
     public override void Initialize()
     {
         base.Initialize();
-        SubscribeLocalEvent<ClimbingComponent, PlayerDetachedEvent>(OnPlayerDetached);
+        SubscribeLocalEvent<NDAutoClimbComponent, ComponentShutdown>(OnShutdown);
     }
 
-    private void OnPlayerDetached(Entity<ClimbingComponent> ent, ref PlayerDetachedEvent args)
+    private void OnShutdown(EntityUid uid, NDAutoClimbComponent component, ComponentShutdown args)
     {
-        StopAttempt(ent.Owner);
+        StopAttempt(component);
     }
 
-    private void StopAttempt(EntityUid uid)
+    private void StopAttempt(NDAutoClimbComponent component)
     {
-        if (_attempts.Remove(uid, out var attempt) && _doAfter.IsRunning(attempt.Action))
-            _doAfter.Cancel(attempt.Action);
+        if (_doAfter.IsRunning(component.Action))
+            _doAfter.Cancel(component.Action);
+
+        component.Target = null;
+        component.Action = null;
     }
 
     public override void Update(float frameTime)
     {
-        var players = EntityQueryEnumerator<ActorComponent, InputMoverComponent, ClimbingComponent, FixturesComponent>();
-        while (players.MoveNext(out var uid, out _, out var input, out var climbing, out var fixtures))
+        var query = EntityQueryEnumerator<NDAutoClimbComponent, InputMoverComponent, ClimbingComponent, FixturesComponent>();
+        while (query.MoveNext(out var uid, out var autoClimb, out var input, out var climbing, out var fixtures))
         {
             var target = input.CanMove && input.HasDirectionalMovement && climbing.CanClimb && !climbing.IsClimbing
                 ? FindObstacle(uid, fixtures, input.WishDir)
                 : null;
 
-            if (_attempts.TryGetValue(uid, out var attempt) && attempt.Target == target)
+            if (autoClimb.Target == target)
                 continue;
 
-            StopAttempt(uid);
+            StopAttempt(autoClimb);
             if (target is not { } obstacle || _doAfter.IsRunning(climbing.DoAfter))
                 continue;
 
-            _climb.TryClimb(uid, uid, obstacle, out var action, climbing: climbing);
-            _attempts[uid] = (obstacle, action);
+            autoClimb.Target = obstacle;
+            _climb.TryClimb(uid, uid, obstacle, out autoClimb.Action, climbing: climbing);
         }
     }
 

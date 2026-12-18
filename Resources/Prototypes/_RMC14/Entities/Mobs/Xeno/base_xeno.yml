@@ -106,6 +106,7 @@
     baseWalkSpeed: 2.2
     baseSprintSpeed: 4
   - type: Climbing
+  - type: NDAutoClimb
   - type: Insulated
   - type: Input
     context: "xenonid"
