@@ -1,5 +1,5 @@
-ent-CMXenoDroneBase = Трутень
-    .desc = Инопланетный трутень.
+ent-CMXenoDroneBase = Дрон
+    .desc = Инопланетный дрон.
 ent-CMXenoDrone = { ent-CMXenoDroneBase }
     .desc = { ent-CMXenoDroneBase.desc }
 ent-CMXenoDroneGardener = { ent-CMXenoDroneBase }
