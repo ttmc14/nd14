@@ -1,59 +1,59 @@
 # Whisper
 - type: rank
   id: RMCRankProvostSectorMarshal
-  name: Sector Marshal
-  prefix: PvSM.
+  name: Секторальный Маршал # ND edit
+  prefix: Сек. Маршал # ND edit
   paygrade: O9
 
 # Admin
 - type: rank
   id: RMCRankProvostSeniorMarshal
-  name: Senior Marshal
-  prefix: PvSnM.
+  name: Старший Маршал # ND edit
+  prefix: Ст. Маршал # ND edit
   paygrade: O8
 
 # Admin
 - type: rank
   id: RMCRankProvostMarshal
-  name: Marshal
-  prefix: PvM.
+  name: Маршал # ND edit
+  prefix: Маршал # ND edit
   paygrade: O7
 
 # Admin
 - type: rank
   id: RMCRankProvostDeputyMarshal
-  name: Deputy Marshal
-  prefix: PvDM.
+  name: Заместитель Маршала # ND edit
+  prefix: Зам. Маршала # ND edit
   paygrade: O6
 
 # Whitelisted
 - type: rank
   id: RMCRankProvostInspector
-  name: Provost Inspector
-  prefix: PvI.
+  name: Инспектор военной полиции # ND edit
+  prefix: Инсп. ВП # ND edit
   paygrade: O4
 
 # Fax responder
 - type: rank
   id: RMCRankProvostCommunicationsOfficer
-  name: Communications Officer
-  prefix: ComOff.
+  name: Офицер связи # ND edit
+  prefix: Офиц. связи # ND edit
   paygrade: O2
 
 - type: rank
   id: RMCRankProvostAdvisor
-  name: Sergeant Major
-  prefix: SgtMaj.
+  name: Сержант Майор # ND edit
+  prefix: Серж. Майор # ND edit
   paygrade: E9E
 
 - type: rank
   id: RMCRankProvostProvostTeamLeader
-  name: Master Sergeant
-  prefix: MSgt.
+  name: Мастер Сержант # ND edit
+  prefix: Маст. Серж. # ND edit
   paygrade: E8
 
 - type: rank
   id: RMCRankProvostProvostEnforcer
-  name: Staff Sergeant
-  prefix: SSgt.
+  name: Старший Сержант # ND edit
+  prefix: Ст. Серж. # ND edit
   paygrade: E6

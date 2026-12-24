@@ -4,31 +4,33 @@ language-menu-known-tab = Known Languages
 language-menu-learning-tab = Learning Languages
 
 # Language names
-language-English-name = Общегалактический
-language-Xeno-name = Язык Ксеноморфов
-language-Spanish-name = Транслит Великой Империи Нотда
-language-French-name = Транслит Ноократии Эранта
-language-Japanese-name = Миртанийский
-language-Chinese-name = Советский Транслит
-language-Russian-name = Транслит СНК
-language-German-name = Транслит Умпорской Федерации
-language-Scandinavian-name = Фронтирский диалект
+language-English-name = Английский
+language-Xeno-name = Язык ксеноморфов
+language-Spanish-name = Испанский
+language-French-name = Французский
+language-Japanese-name = Японский
+language-Chinese-name = Китайский
+language-Russian-name = Русский
+language-German-name = Немецкий
+language-Scandinavian-name = Скандинавский
+language-Hindi-name = Хинди
 language-SignLanguage-name = Язык жестов
 language-Primitive-name = Примитивный язык
 
 # Language descr
-language-English-description = Транслит, на котором говорят все!
+language-English-description = Земной язык.
 language-Xeno-description = Инопланетный язык ксеноморфов.
-language-Xeno-first-contact = Инопланетный язык ксеноморфов.
-language-Spanish-description = Язык многих аристократических родов ВИН, локально распространён среди беженцев из ВИН.
-language-French-description = Транслит научной и художественной элиты общества.
-language-Japanese-description = То, на чём говорят сыны и дочери Императора Миртана.
-language-Chinese-description = На этом диалекте говорит весь народ СПН.
-language-Russian-description = На этом диалекте говорит большой кусок населения Союза Независимых Колоний.
-language-German-description = Транслит, на котором говорят верные труженники Федерации.
-language-Scandinavian-description = Это диалект, свойственный жителям корпоративной зоны Большой Пятёрки и других областей Фронтира. Является диалектом общегалактического.
-language-SignLanguage-description = Язык состоящий из движений руками и телом.
-language-Primitive-description = Примитивный язык животных, состоящий из различных звуков.
+language-Xeno-first-contact = Звуки следуют по образцу, свойственному инопланетному улью.
+language-Spanish-description = Земной язык.
+language-French-description = Земной язык.
+language-Japanese-description = Земной язык.
+language-Chinese-description = Земной язык.
+language-Russian-description = Земной язык.
+language-German-description = Земной язык.
+language-Scandinavian-description = Земной язык.
+language-Hindi-description = Земной язык.
+language-SignLanguage-description = Визуальный язык, использующий жесты рук и движения тела.
+language-Primitive-description = Примитивный язык, состоящий из визгов, уханий и жестов.
 
 # Game hud
 game-hud-open-language-menu-button-tooltip = Open Language Menu (Change Speaking Language)
