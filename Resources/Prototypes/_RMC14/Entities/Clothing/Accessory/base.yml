@@ -27,6 +27,7 @@
     - Poncho
     - Mask
     - Utility
+    - Paint # ND edit
 
 - type: entity
   abstract: true
