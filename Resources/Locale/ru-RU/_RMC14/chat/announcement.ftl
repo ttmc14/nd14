@@ -1,48 +1,112 @@
 rmc-announcement-author = Командования
-rmc-announcement-author-shipside = Корабельного командования
-rmc-announcement-author-highcommand = Верховного командования КМП США
+rmc-announcement-author-shipside = Командования Корабля
+rmc-announcement-author-highcommand = Верховного Командования КМП США
+rmc-announcement-author-spp = Командования СПН
+rmc-announcement-author-pmc = Командования ЧВК
 rmc-announcement-author-queen-mother = Императрицы
-rmc-announcement-message = [font size=16][bold][color=#CECECE]Объявление { $author }[/color][/bold][/font][font size=16][color=red]
-    
-    { $message }
-rmc-announcement-message-signed = [font size=16][bold][color=#CECECE]Объявление { $author }[/color][/bold][/font][font size=16][color=red]
-    
-    { $message }[italic]
-    
-    Авторизовано:
-    { $name }[/italic][/color][/font]
-rmc-announcement-message-raw = [font size=16][bold][color=#CECECE]{ $author }[/color][/bold][/font][font size=16][color=red]
-    
-    { $message }
-rmc-announcement-ares-message = [color=#CECECE][font size=16][bold]АРЕС v3.2 Постановка боевой задачи[/bold][/font][/color][color=red][font size=16][bold]
-    
-    { $message }[/bold][/font][/color]
-rmc-announcement-ares-lz-designated =
-    Боевой приказ отдан:
-    
-    Зона { $name } назначена основной зоной высадки.
-rmc-announcement-ares-online = [color=#CECECE][font size=16][bold]АРЕС Онлайн[/bold][/font][/color][color=red][font size=16][bold]
-    
-    { $message }[/bold][/font][/color]
-rmc-announcement-ares-map = [color=#CECECE][font size=16][bold]Фрегат США[/bold][/font][/color][color=red][font size=16][bold]
-    
-    { $message }[/bold][/font][/color]
-rmc-announcement-cooldown = Между объявлениями должно пройти не менее { $seconds } секунд.
-rmc-announcement-dropship-message = [color=#CECECE][font size=16][bold]Оповещение с десантного корабля[/bold][/font][/color][color=red][font size=16][bold]
-    
-    { $message }[/bold][/font][/color]
-rmc-announcement-emergency-dropship-crash = [font size=14][bold][color=#CECECE]ЧРЕЗВЫЧАЙНАЯ СИТУАЦИЯ[/color][/bold][/font][font size=16][color=red]
-    ДЕСАНТНЫЙ КОРАБЛЬ НА ТРАЕКТОРИИ СТОЛКНОВЕНИЯ. АВАРИЯ НЕИЗБЕЖНА.[/color][/font]
-rmc-announcement-delta = [color=#CECECE][font size=16][bold]АВАРИЙНАЯ АВТОРИЗАЦИЯ САМОУНИЧТОЖЕНИЯ[/bold][/font][/color][color=red][font size=16][bold]
-    
-    ОПАСНОСТЬ! ARES v3.1 авторизовал аварийное уничтожение путём перегрузки реактора инженерного отсека. Квалифицированные инженеры могут настроить активные термоядерные реакторы с помощью мультитула.[/bold][/font][/color]
-rmc-announcement-general-quarters = ВНИМАНИЕ! ПО БОЕВЫМ МЕСТАМ. ВСЕМУ ЭКИПАЖУ ЗАНЯТЬ СВОИ ПОСТЫ.
-rmc-announcement-dropship-hijack = Обнаружен незапланированный вылет десантного корабля из зоны операций. Вероятен захват. Автопилот отключен.
-rmc-announcement-dropship-hijack-hive = Королева приказала металлической птице лететь в небесный металлический улей! Возрадуемся!
+
+rmc-announcement-title-command = >> КОМАНДОВАНИЕ <<
+rmc-announcement-title-command-spp = >> КОМАНДОВАНИЕ СПН <<
+rmc-announcement-title-command-pmc = >> КОМАНДОВАНИЕ ЧВК <<
+rmc-announcement-title-overwatch = >> НАБЛЮДЕНИЕ <<
+rmc-announcement-title-overwatch-squad = >> НАБЛЮДЕНИЕ {$squad} <<
+rmc-announcement-title-queen = >> КОРОЛЕВА <<
+rmc-announcement-title-alert-level = УРОВЕНЬ ТРЕВОГИ
+rmc-announcement-title-alert-level-green = УРОВЕНЬ ТРЕВОГИ: ЗЕЛЁНЫЙ
+rmc-announcement-title-alert-level-blue = УРОВЕНЬ ТРЕВОГИ: СИНИЙ
+rmc-announcement-title-alert-level-red = УРОВЕНЬ ТРЕВОГИ: КРАСНЫЙ
+rmc-announcement-title-alert-level-delta = УРОВЕНЬ ТРЕВОГИ: ДЕЛЬТА
+rmc-announcement-speaker-line = — {$name}, {$job}
+rmc-announcement-speaker-line-no-job = — {$name}
+
+rmc-announcement-first-deployment-message =
+    {$time}
+    {$planet}
+    {$assignment}
+rmc-announcement-first-deployment-time = {$time} Ч, {$date}
+rmc-announcement-first-deployment-operation = Операция {$name}
+rmc-announcement-first-deployment-assignment-combat = 2-я рота "Пикирующие соколы"
+rmc-announcement-first-deployment-assignment-flight-crew = Лётный состав, {$warship}
+rmc-announcement-first-deployment-assignment-security = Военная полиция, {$warship}
+rmc-announcement-first-deployment-assignment-engineering = Инженерный отдел, {$warship}
+rmc-announcement-first-deployment-assignment-medical = Медицинский отдел, {$warship}
+rmc-announcement-first-deployment-assignment-logistics = Отдел снабжения, {$warship}
+rmc-announcement-first-deployment-assignment-liaison = Корпоративное представительство, {$warship}
+rmc-announcement-first-deployment-assignment-crew = Экипаж, {$warship}
+
+rmc-announcement-message = [font size=16][bold][color=#CECECE]Объявление {$author}[/color][/bold][/font][font size=16][color=red]
+
+    {$message}[/color][/font]
+
+rmc-announcement-message-signed = [font size=16][bold][color=#CECECE]Объявление {$author}[/color][/bold][/font][font size=16][color=red]
+
+    {$message}[italic]
+
+    Подписано,
+    {$name}[/italic][/color][/font]
+
+rmc-announcement-message-raw = [font size=16][bold][color=#CECECE]{$author}[/color][/bold][/font][font size=16][color=red]
+
+    {$message}[/color][/font]
+
+rmc-announcement-ares-message = [color=#CECECE][font size=16][bold]ARES v3.2 Приказ о порядке проведения операции[/bold][/font][/color][color=red][font size=16][bold]
+
+    {$message}[/bold][/font][/color]
+
+rmc-announcement-ares-lz-designated = Издан приказ командования:
+
+    {$name} назначена основной зоной высадки.
+
+rmc-announcement-lz-designated-overlay = {$name} назначена основной зоной высадки.
+
+rmc-announcement-ares-online = [color=#CECECE][font size=16][bold]ARES в сети[/bold][/font][/color][color=red][font size=16][bold]
+
+    {$message}[/bold][/font][/color]
+
+rmc-announcement-ares-map = [color=#CECECE][font size=16][bold]ВКСШ Алмайер[/bold][/font][/color][color=red][font size=16][bold]
+
+    {$message}[/bold][/font][/color]
+
+rmc-announcement-ares-varadero = [color=#CECECE][font size=16][bold]Новый Варадеро, односторонний аварийный ретранслятор КМП США[/bold][/font][/color][color=red][font size=14][bold]
+
+    {$message}[/bold][/font][/color]
+
+rmc-announcement-cooldown = Пожалуйста, подождите не менее {$seconds} секунд между объявлениями
+
+rmc-announcement-dropship-message = [color=#CECECE][font size=16][bold]Оповещение десантного корабля[/bold][/font][/color][color=red][font size=16][bold]
+
+    {$message}[/bold][/font][/color]
+
+rmc-announcement-anti-air = [color=#CECECE][font size=16][bold]Система ПВО IX-50 MGAD[/bold][/font][/color][color=red][font size=16][bold]
+
+    {$message}[/bold][/font][/color]
+
+rmc-announcement-emergency-dropship-crash = [font size=14][bold][color=#CECECE]ТРЕВОГА[/color][/bold][/font][font size=16][color=red]
+  ДЕСАНТНЫЙ КОРАБЛЬ НА КУРСЕ СТОЛКНОВЕНИЯ. КРУШЕНИЕ НЕИЗБЕЖНО.[/color][/font]
+
+rmc-announcement-delta = [color=#CECECE][font size=16][bold]АВАРИЙНОЕ САМОУНИЧТОЖЕНИЕ РАЗРЕШЕНО[/bold][/font][/color][color=red][font size=16][bold]
+
+     ОПАСНОСТЬ, ARES санкционировал аварийное самоуничтожение через перегрузку инженерных реакторов. Квалифицированные инженеры могут настроить активные термоядерные реакторы с помощью мультитула.[/bold][/font][/color]
+
+rmc-announcement-general-quarters = ВНИМАНИЕ! БОЕВАЯ ТРЕВОГА. ВСЕМ СРОЧНО ЗАНЯТЬ БОЕВЫЕ ПОСТЫ.
+
+rmc-announcement-dropship-hijack = Обнаружен незапланированный отход десантного корабля из операционной зоны. Вероятен угон. Автопилот отключается.
+
+rmc-announcement-dropship-hijack-hive = Королева приказала металлической птице лететь к металлическому улью в небе! Радуйтесь!
+
 rmc-announcement-ares-command = [color=#CECECE][font size=16][bold]ARES v3.2[/bold][/font][/color][color=red][font size=16]
-    
-    { $message }[/font][/color]
-rmc-announcement-unidentified-lifesigns = [color=#CECECE][font size=16][bold]Неопознанные сигнатуры жизни[/bold][/font][/color][color=red][font size=16][bold]
-    
-    Обнаружено примерно ({ $count }) неопознанных форм жизни на десантном корабле { $name }. Рекомендация: загерметизировать все выходы, включая воздуховоды и вентиляцию.[/bold][/font][/color]
-rmc-announcement-shipside-header = Пожалуйста, введите текст объявления для экипажа
+
+    {$message}[/font][/color]
+
+rmc-announcement-unidentified-lifesigns = [color=#CECECE][font size=16][bold]Неопознанные формы жизни[/bold][/font][/color][color=red][font size=16][bold]
+
+    Обнаружены неопознанные формы жизни ({$count}) на борту десантного корабля {$name}. Рекомендация: блокировка внешних портов доступа, включая вентиляционные каналы и шахты.[/bold][/font][/color]
+
+rmc-announcement-shipside-header = Пожалуйста, напишите сообщение для экипажа
+rmc-announcement-echo-confirm-title = Подтвердите активацию
+rmc-announcement-echo-confirm-message = Подтвердите активацию отряда "Эхо" для {$message}
+rmc-announcement-echo-reason-title = Какова цель отряда "Эхо"?
+rmc-announcement-overwatch-untrained = Вы не обучены работе с наблюдением!
+rmc-announcement-evacuation-confirm = Подтвердить?
+rmc-announcement-evacuation-cancel = Отменить эвакуацию
+rmc-announcement-evacuation-initiate = Начать эвакуацию

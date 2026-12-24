@@ -1,66 +1,66 @@
 - type: rank
   id: RMCRankMajorGeneral
-  name: Major General
-  prefix: MajGen.
+  name: Генерал Майор # ND edit
+  prefix: Ген. Майор # ND edit
   paygrade: O8
 
 - type: rank
   id: RMCRankBrigadierGeneral
-  name: Brigadier General
-  prefix: BGen.
+  name: Бригадный Генерал # ND edit
+  prefix: Бриг. Ген. # ND edit
   paygrade: O7
 
 - type: rank
   id: RMCRankColonel
-  name: Colonel
-  prefix: Col.
+  name: Полковник # ND edit
+  prefix: Полк. # ND edit
   paygrade: O6
 
 - type: rank
   id: RMCRankLieutenantColonel
-  name: Lieutenant Colonel
-  prefix: LtCol.
+  name: Подполковник # ND edit
+  prefix: Подполк. # ND edit
   paygrade: O5
 
 - type: rank
   id: RMCRankMajor
-  name: Major
-  prefix: Maj.
+  name: Майор # ND edit
+  prefix: Майор # ND edit
   paygrade: O4
 
 - type: rank
   id: RMCRankCaptain
-  name: Captain
-  prefix: Capt.
+  name: Капитан # ND edit
+  prefix: Капитан # ND edit
   paygrade: O3
 
 - type: rank
   id: RMCRankFirstLT
-  name: First Lieutenant
-  prefix: 1stLt.
+  name: Первый Лейтенант # ND edit
+  prefix: 1-ый. Лейт. # ND edit
   paygrade: O2
 
 - type: rank
   id: RMCRankSecondLT
-  name: Second Lieutenant
-  prefix: 2ndLt.
+  name: Второй Лейтенант # ND edit
+  prefix: 2-ой. Лейт. # ND edit
   paygrade: O1
 
 - type: rank
   id: RMCRankChiefWarrantOfficer
-  name: Chief Warrant Officer
-  prefix: CWarOff.
+  name: Старший Уорент-Офицер # ND edit
+  prefix: Ст. Уор. Оф. # ND edit
   paygrade: O0-2
 
 - type: rank
   id: RMCRankWarrantOfficer
-  name: Warrant Officer
-  prefix: WarOff.
+  name: Уоррент-Офицер # ND edit
+  prefix: Уор. Оф. # ND edit
   paygrade: O0-1
 
 - type: rank
   id: RMCRankWarrantOfficerDCCRankUp
-  name: Warrant Officer
-  prefix: WarOff.
+  name: Уоррент-Офицер # ND edit
+  prefix: Уор. Оф. # ND edit
   paygrade: O0-1
   jobIcon: RMCJobIconDCCRankUpWO

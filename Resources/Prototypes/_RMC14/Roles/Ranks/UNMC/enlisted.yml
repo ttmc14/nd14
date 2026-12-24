@@ -1,71 +1,71 @@
 - type: rank
   id: RMCRankSergeantMajor
-  name: Sergeant Major
-  prefix: SgtMaj.
+  name: Сержант-Майор # ND edit
+  prefix: Серж.-Майор # ND edit
   paygrade: E9E
 
 - type: rank
   id: RMCRankMasterGunnerySergeant
-  name: Master Gunnery Sergeant
-  prefix: MGySgt.
+  name: Мастер Комендор-Сержант # ND edit
+  prefix: Мст. Ком-Серж. # ND edit
   paygrade: E9
 
 - type: rank
   id: RMCRankFirstSergeant
-  name: First Sergeant
-  prefix: 1stSgt.
+  name: Первый Сержант # ND edit
+  prefix: 1-й Сержант # ND edit
   paygrade: E8E
 
 - type: rank
   id: RMCRankMasterSergeant
-  name: Master Sergeant
-  prefix: MSgt.
+  name: Мастер-Сержант # ND edit
+  prefix: Мст-Серж. # ND edit
   paygrade: E8
 
 - type: rank
   id: RMCRankGunnerySergeant
-  name: Gunnery Sergeant
-  prefix: GySgt.
+  name: Комендор-Сержант # ND edit
+  prefix: Ком-Серж. # ND edit
   paygrade: E7
 
 - type: rank
   id: RMCRankStaffSergeant
-  name: Staff Sergeant
-  prefix: SSgt.
+  name: Штаб-Сержант # ND edit
+  prefix: Штаб-Серж. # ND edit
   paygrade: E6
 
 - type: rank
   id: RMCRankSergeant
-  name: Sergeant
-  prefix: Sgt.
+  name: Сержант # ND edit
+  prefix: Серж. # ND edit
   paygrade: E5
 
 - type: rank
   id: RMCRankCorporal
-  name: Corporal
-  prefix: Cpl.
+  name: Капрал # ND edit
+  prefix: Капрал # ND edit
   paygrade: E4
 
 - type: rank
   id: RMCRankLanceCorporal
-  name: Lance Corporal
-  prefix: LCpl.
+  name: Младший Капрал # ND edit
+  prefix: Мл. Капрал # ND edit
   paygrade: E3
 
 - type: rank
   id: RMCRankPrivateFirstClass
-  name: Private First Class
-  prefix: PFC.
+  name: Рядовой Первого Класса # ND edit
+  prefix: Ряд. 1-го Кл. # ND edit
   paygrade: E2
 
 - type: rank
   id: RMCRankPrivate
-  name: Private
-  prefix: PVT.
+  name: Рядовой # ND edit
+  prefix: Ряд. # ND edit
   paygrade: E1
 
 - type: rank
   id: RMCRankRecruit
-  name: Recruit
-  prefix: Rct.
+  name: Рекрут # ND edit
+  prefix: Рекр. # ND edit
   paygrade: E0

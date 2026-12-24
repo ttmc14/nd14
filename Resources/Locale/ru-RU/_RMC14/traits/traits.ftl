@@ -10,26 +10,29 @@ rmc-trait-spanish-accent-desc = Вы прибыли из космической 
 rmc-trait-scottish-accent-name = Шотландский акцент
 rmc-trait-scottish-accent-desc = Для тех, кто родом из горного клана.
 
-rmc-trait-spanish-language-name = Испанский язык
+rmc-trait-spanish-language-name = Испанский
 rmc-trait-spanish-language-desc = Вы можете свободно говорить на этом языке.
 
-rmc-trait-french-language-name = Французкий язык
+rmc-trait-french-language-name = Французский
 rmc-trait-french-language-desc = Вы можете свободно говорить на этом языке.
 
-rmc-trait-japanese-language-name = Японский язык
+rmc-trait-japanese-language-name = Японский
 rmc-trait-japanese-language-desc = Вы можете свободно говорить на этом языке.
 
-rmc-trait-chinese-language-name = Китайский язык
+rmc-trait-chinese-language-name = Китайский
 rmc-trait-chinese-language-desc = Вы можете свободно говорить на этом языке.
 
-rmc-trait-russian-language-name = Русский язык
+rmc-trait-russian-language-name = Русский
 rmc-trait-russian-language-desc = Вы можете свободно говорить на этом языке.
 
-rmc-trait-german-language-name = Немецкий язык
+rmc-trait-german-language-name = Немецкий
 rmc-trait-german-language-desc = Вы можете свободно говорить на этом языке.
 
-rmc-trait-scandinavian-language-name = Скандинавский язык
+rmc-trait-scandinavian-language-name = Скандинавский
 rmc-trait-scandinavian-language-desc = Вы можете свободно говорить на этом языке.
+
+rmc-trait-hindi-language-name = Хинди
+rmc-trait-hindi-language-desc = Вы можете свободно говорить на этом языке.
 
 rmc-trait-group-languages = Языки
 rmc-trait-group-other-speech = Другие разговорные черты
