@@ -1,0 +1,314 @@
+- type: entity
+  parent: ColMarTechBase
+  id: NDVendorAccessory
+  name: ColMarTech accessory vendor
+  description: An automated supply unit packed with all the little extras every Marine loves.
+  components:
+  - type: Sprite
+    sprite: _RMC14/Structures/Machines/VendingMachines/robotics.rsi
+    layers:
+    - state: "off"
+      map: [ "enum.VendingMachineVisualLayers.Base" ]
+    - state: "normal-unshaded"
+      map: [ "enum.VendingMachineVisualLayers.BaseUnshaded" ]
+      shader: unshaded
+  - type: CMAutomatedVendor
+    canManualRestock: true
+    access:
+    - "CMAccessMarinePrep"
+    hackable: true
+    sections:
+    - name: Аксессуары
+      choices: { RMCAccessory: 1 }
+      entries:
+      - id: RMCWatchCheap
+      - id: RMCWatchBasic
+      - id: RMCWatchSurv
+      - id: RMCWatchPilot
+      - id: RMCWatchLiaison
+      - id: RMCWatchSynth
+      - id: CMSparePDTLBattleBuddyKit
+    - name: Патчи
+      choices: { RMCPatch: 5 }
+      entries:
+      - id: RMCPatchMedic
+      - id: RMCPatchPeace
+      - id: RMCPatchFallingFalcons
+      - id: RMCPatchFallingFalconsAlt
+      - id: RMCPatchFallingFalconsLarge
+      - id: RMCPatchUNMC
+      - id: RMCPatchUnitedNations
+      - id: RMCPatchUnitedNationsSquare
+    - name: Краска для брони
+      choices: { RMCPVEArmorPaint: 3 }
+      entries:
+      - id: RMCPVEArmorPaintSkull
+      - id: RMCPVEArmorPaintHeart
+      - id: RMCPVEArmorPaintMedic
+      - id: RMCPVEArmorPaintUN
+      - id: RMCPVEArmorPaintTarget
+      - id: RMCPVEArmorPaintSmileyFace
+      - id: RMCPVEArmorPaintNeutralFace
+      - id: RMCPVEArmorPaintCross
+      - id: RMCPVEArmorPaintInscription
+      - id: RMCPVEArmorPaintMixtape
+    - name: Бумаги
+      choices: { CMPaperwork: 5 }
+      entries:
+      - id: CMPen
+      - id: CMPenFountain
+      - id: CMPaper
+      - id: CMClipboard
+      - id: CMFolderBlack
+      - id: CMFolderBlue
+      - id: CMFolderRed
+      - id: CMFolderWhite
+      - id: CMFolderYellow
+    - name: Плюшевые игрушки
+      choices: { CMPlushie: 1 }
+      entries:
+      - id: CMPlushieFarwa
+      - id: CMPlushieBarricade
+      - id: CMPlushieBee
+      - id: RMCPlushieSharkGrey
+      - id: RMCPlushieSharkBlue
+      - id: RMCPlushieSharkPink
+      - id: RMCPlushieMoth
+      - id: CMPlushieRock
+      - id: CMPlushieTherapy
+      - id: RMCPlushieGnarpGnarp
+      - id: RMCPlushieGnarpGnarpAlt
+    - name: Развлечения
+      choices: { RMCRecreational: 5 }
+      entries:
+      - id: RMCCassettePlayer
+      - id: RMCPouchCassette
+      - id: RMCCassetteTapeWigWoo1
+      - id: RMCCassetteTapeMendax
+      - id: RMCCassetteTapeNighty
+      - id: RMCCassetteTapeGoodShowOldChap
+      - id: RMCCassetteTapeRedQwesta
+      - id: RMCCassetteTapeBolgarich
+      - id: RMCCassetteTapeQwertyquerty
+      - id: RMCCassetteTapePigeonBeans
+      - id: RMCCassetteTapeCustom
+      - id: RMCMagazineBootsN54
+      - id: RMCMagazineBootsN55
+      - id: RMCMagazineBootsN117
+      - id: RMCMagazineBootsN150
+      - id: RMCMagazineBootsN160
+      - id: RMCMagazineWeYaOrrery
+      - id: RMCMagazineWeYaOrreryN184
+      - id: d20Dice
+      - id: d6Dice
+    - name: Курительные принадлежности
+      choices: { RMCSmokable: 3 }
+      entries:
+      - id: RMCCigarettePackLuckySloths
+      - id: RMCCigarettePackArcturianAce
+      - id: RMCCigarettePackLadyFingers
+      - id: RMCCigarettePackEmeraldGreens
+      - id: RMCCigarettePackElectroGolds
+      - id: RMCCigarettePackSolRedsTurquoise
+      - id: RMCCigarettePackSolRedsYellow
+      - id: RMCCigarettePackWeYaGold
+      - id: RMCCigarettePackExecutiveSelect
+      - id: RMCTarbackTube
+      - id: RMCTarbackCase
+      - id: RMCShioRoyalsTube
+      - id: RMCShioRoyalsCase
+      - id: Cigar
+      - id: RMCZippo
+      - id: RMCZippoExec
+      - id: RMCZippoGold
+      - id: RMCLighter
+      - id: RMCMatchboxFull
+    - name: Очки и защитные очки
+      choices: { RMCGlasses: 5 }
+      entries:
+      - id: RMCGlassesAviators
+      - id: RMCGlassesAviatorsSilver
+      - id: RMCEyepatch
+      - id: RMCGreenEyepatch
+      - id: RMCWhiteEyepatch
+      - id: RMCGlassesMarineRpg
+      - id: RMCGlassesMarineRpgOld
+      - id: RMCHipsterGlasses
+      - id: RMCHippieGlasses
+      - id: RMCGlassesTriMaxYellowFake
+      - id: RMCGlassesTriMaxBronzeFake
+      - id: RMCGlassesTriMaxBlackFake
+      - id: RMCGogglesBallistic
+      - id: RMCGogglesPrescriptionBallistic
+      - id: RMCGogglesBallisticBlack
+      - id: RMCGogglesBallisticOrange
+      - id: RMCGogglesBallisticRed
+      - id: RMCGogglesBallisticBlue
+      - id: RMCGogglesBallisticPurple
+      - id: RMCGogglesBallisticYellow
+      - id: RMCGogglesBallisticSquad
+      - id: RMCGogglesM1A1Ballistic
+      - id: RMCGogglesBallisticPolarizedBlue
+      - id: RMCGogglesBallisticPolarizedOrange
+      - id: RMCGogglesM1A1BallisticBlue
+      - id: RMCSunglassesBigFake
+      - id: RMCSunglassesBigFakeRed
+      - id: RMCSunglassesBigFakeOrange
+      - id: RMCSunglassesBigFakeYellow
+      - id: RMCSunglassesBigFakeGreen
+      - id: RMCSunglassesBigFakeBlue
+      - id: RMCSunglasses
+      - id: RMCHippieGlassesBloodred
+      - id: RMCHippieGlassesGreen
+      - id: RMCHippieGlassesMidnight
+      - id: RMCHippieGlassesNightblue
+      - id: RMCHippieGlassesPink
+      - id: RMCHippieGlassesSunrise
+      - id: RMCHippieGlassesSunset
+    - name: Визоры
+      choices: { RMCHelmetGarb: 2 }
+      entries:
+      - id: RMCVisorPilotBlack
+      - id: RMCVisorPilotDarkblue
+      - id: RMCVisorPilotLightblue
+      - id: RMCVisorPilotPurple
+      - id: RMCVisorPilotRed
+      - id: RMCVisorPilotYellow
+    - name: Украшения для шлема
+      choices: { RMCHelmetGarb: 5 }
+      entries:
+      - id: RMCHelmetGarbPestSpray
+      - id: RMCHelmetGarbNightVision
+      - id: RMCHelmetGarbNightVisionPVE
+      - id: RMCHelmetGarbNetting
+      - id: RMCHelmetGarbNettingUrban
+      - id: RMCHelmetGarbNettingDesert
+      - id: RMCHelmetGarbNettingJungle
+      - id: RMCHelmetGarbRainCover
+      - id: RMCHelmetGarbRainCoverUrban
+      - id: RMCHelmetGarbRainCoverDesert
+      - id: RMCHelmetGarbRainCoverJungle
+      - id: RMCHelmetGarbBuckshot
+      - id: RMCHelmetGarbFlechette
+      - id: RMCHelmetGarbSlug
+      - id: RMCHelmetGarbCartridge
+      - id: RMCHelmetGarbGasmask
+      - id: RMCHelmetGarbGasmaskDesert
+      - id: RMCHelmetGarbGasmaskJungle
+      - id: RMCHelmetGarbGasmaskUrban
+      - id: RMCHelmetGarbFeather
+      - id: RMCHelmetGarbFeatherRed
+      - id: RMCHelmetGarbFeatherBlue
+      - id: RMCHelmetGarbFeatherYellow
+      - id: RMCHelmetGarbFeatherPurple
+      - id: RMCHelmetGarbGunOil
+      - id: RMCHelmetGarbRosary
+      - id: RMCHelmetGarbPrescription
+      - id: RMCHelmetGarbWire
+      - id: RMCHelmetGarbChaplainPatch
+      - id: RMCHelmetGarbPeaceFlair
+      - id: RMCHelmetGarbIoFlair
+      - id: RMCHelmetGarbTerraTekFlair
+      - id: RMCHelmetGarbUNMCFlair
+      - id: RMCHelmetGarbMovieTicket
+      - id: RMCHelmetGarbXM43E1
+      - id: RMCHelmetGarbRabbitsFoot
+      - id: RMCVisorSWAT
+    - name: Головные уборы
+      choices: { RMCHead: 5 }
+      entries:
+      - id: RMCHeadBeretSquad
+      - id: RMCHeadBeretGreen
+      - id: CMHeadBeretTan
+      - id: RMCHeadBeret
+      - id: RMCBoonie
+      - id: RMCBoonieTan
+      - id: RMCHeadCapFlippable
+      - id: RMCHeadCapRoyal
+      - id: RMCHeadBoonieRoyal
+      - id: CMHeadBandBrown
+      - id: CMHeadBandGreen
+      - id: CMHeadBandGray
+      - id: CMHeadBandRed
+      - id: CMHeadBandTan
+      - id: RMCHeadBandSquad
+      - id: RMCHeadBeanie
+      - id: RMCHeadBeanieTan
+      - id: RMCHeadBeanieGreen
+      - id: RMCHeadBeanieGray
+      - id: RMCHeadUNMCHeadset
+      - id: RMCHeadRoyalHeadset
+      - id: RMCHeadDurag
+      - id: RMCHeadDuragBlack
+      - id: RMCHeadBandana
+      - id: RMCHeadBandanaTan
+    - name: Маски
+      choices: { CMMask: 5 }
+      entries:
+      - id: RMCMaskBalaclava
+      - id: RMCMaskBalaclavaGreen
+      - id: CMMaskCoif
+      - id: CMMaskGas
+      - id: CMMaskSterile
+      - id: RMCMaskScarfSquad
+      - id: RMCMaskScarfRedDown
+      - id: RMCMaskScarfBlackDown
+      - id: RMCMaskScarfGrayDown
+      - id: RMCMaskScarfGreenDown
+      - id: RMCMaskScarfTanDown
+      - id: RMCMaskNeckerchiefTan
+      - id: RMCMaskNeckerchiefBlack
+      - id: RMCMaskNeckerchiefGray
+      - id: RMCMaskNeckerchiefGreen
+      - id: RMCMaskNeckerchiefWhite
+      - id: RMCMaskNeckerchiefRed
+      - id: RMCMaskTornScarfBlack
+      - id: RMCMaskTornScarfDesert
+      - id: RMCMaskTornScarfGreen
+      - id: RMCMaskTornScarfGrey
+      - id: RMCMaskTornScarfUrban
+      - id: RMCMaskTornScarfSnow
+      - id: RMCMaskSmockBlack
+      - id: RMCMaskSmockCamo
+      - id: RMCMaskCoifGreen
+      - id: RMCMaskCoifGrey
+      - id: RMCMaskCoifTan
+      - id: RMCMaskKeffiyeh
+      - id: RMCMaskKeffiyehBlack
+      - id: RMCMaskKeffiyehBlue
+      - id: RMCMaskKeffiyehGreen
+      - id: RMCMaskKeffiyehWhite
+      - id: RMCMaskKeffiyehRed
+      - id: RMCMaskBalaclavaSkullBlue
+      - id: RMCMaskBalaclavaSkullBlack
+    - name: Разное
+      choices: { RMCClothing: 3 }
+      entries:
+      - id: CMBootsJungleFilled
+      - id: CMBootsUrbanFilled
+      - id: CMBootsBrownFilled
+      - id: CMBootsGreyFilled
+      - id: RMCHandsGreyMarine
+      - id: RMCHandsBrownMarine
+    - name: Оружие
+      choices: { RMCGunCase: 1 }
+      entries:
+      - id: RMCD18Case
+      - id: RMCGunCasePistolM1984Custom
+      - id: RMCGunCasePistolM48A4Loadout
+      - id: RMCGunCasePistolM44Custom
+      - id: RMCGunCasePistolHG45Aguila
+      - id: RMCGunCasePistolHG45Marina
+      - id: RMCGunCasePistolL14Custom
+      - id: RMCGunCaseRevolverWarwickMkVIISnub
+    - name: Ближний бой
+      choices: { RMCMelee: 1 }
+      entries:
+      - id: RMCTantoA
+      - id: RMCTantoB
+      - id: RMCCombatUtilityKnifeA
+      - id: RMCCombatUtilityKnifeB
+      - id: RMCSawtoothDaggerA
+      - id: RMCSawtoothDaggerB
+      - id: RMCFSKnife
+      - id: RMCStraightRazor
