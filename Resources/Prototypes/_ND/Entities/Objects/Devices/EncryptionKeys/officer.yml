@@ -1,0 +1,12 @@
+- type: entity
+  parent: CMEncryptionKey
+  id: NDEncryptionKeyKallCMDSPP
+  name: Ключ шифрования офицерского состава
+  description: Похоже над данным ключом шифрования очень долго работала служба ЗГТ, надеюсь он не попадет в плохие руки.
+  components:
+  - type: EncryptionKey
+    channels:
+    - SPPCommand
+    defaultChannel: SPPCommand
+  - type: Sprite
+    state: upp_key

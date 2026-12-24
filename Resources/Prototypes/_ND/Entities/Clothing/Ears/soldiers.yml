@@ -1,0 +1,68 @@
+- type: entity
+  parent: RMCHeadsetSPPVz1Doz_
+  id: NDHeadsetSPPVZ1Doz
+  name: ГСШ-05
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - NDEncryptionKeyVZ1
+      - RMCEncryptionKeySPP
+
+- type: entity
+  parent: RMCHeadsetSPPVz2Doz_
+  id: NDHeadsetSPPVZ2Doz
+  name: ГСШ-05
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - NDEncryptionKeyKallVZ2
+      - RMCEncryptionKeySPP
+
+- type: entity
+  parent: RMCHeadsetSPPVz3Doz_
+  id: NDHeadsetSPPVZ3Doz
+  name: ГСШ-05
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - NDEncryptionKeyKallVZ3
+      - RMCEncryptionKeySPP
+
+- type: entity
+  parent: RMCHeadsetSPPCMDDoz_
+  id: NDHeadsetSPPVZ1KDoz
+  name: ГСШ-05К
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - NDEncryptionKeyVZ1
+      - RMCEncryptionKeySPP
+      - NDEncryptionKeyKallCMDDoz
+
+- type: entity
+  parent: RMCHeadsetSPPCMDDoz_
+  id: NDHeadsetSPPVZ2KDoz
+  name: ГСШ-05К
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - NDEncryptionKeyKallVZ2
+      - RMCEncryptionKeySPP
+      - NDEncryptionKeyKallCMDDoz
+
+- type: entity
+  parent: RMCHeadsetSPPCMDDoz_
+  id: NDHeadsetSPPVZ3KDoz
+  name: ГСШ-05К
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - NDEncryptionKeyKallVZ3
+      - RMCEncryptionKeySPP
+      - NDEncryptionKeyKallCMDDoz

@@ -1,0 +1,13 @@
+- type: entity
+  parent: RMCHeadsetSPPCMDDoz_
+  id: RMCHeadsetSPPCMDDoz
+  name: ГСШ-05К
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - CMEncryptionKeyVZ1
+      - CMEncryptionKeyKallVZ2
+      - CMEncryptionKeyKallVZ3
+      - RMCEncryptionKeySPP
+      - CMEncryptionKeyKallCMDDoz
