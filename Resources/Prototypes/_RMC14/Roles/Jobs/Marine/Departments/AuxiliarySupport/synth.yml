@@ -23,9 +23,19 @@
   - !type:TotalJobsTimeRequirement
     group: CMJobsEngineering
     time: 36000 # 10 hours
+# ND start edit
+#  - !type:DepartmentTimeRequirement
+#    department: CMMilitaryPolice
+#    time: 54000 # 15 hours
+# ND end edit
   - !type:TotalJobsTimeRequirement
     group: CMJobsMedical
     time: 54000 # 15 hours
+# ND start edit
+#  - !type:DepartmentTimeRequirement
+#    department: CMCommand
+#    time: 54000 # 15 hours
+# ND end edit
   - !type:DepartmentTimeRequirement
     department: CMRequisitions
     time: 36000 # 10 hours

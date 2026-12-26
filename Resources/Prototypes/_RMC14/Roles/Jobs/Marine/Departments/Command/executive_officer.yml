@@ -11,6 +11,11 @@
   - !type:RoleTimeRequirement
     role: CMJobSquadLeader
     time: 36000 # 10 hours
+# ND start edit 
+#  - !type:DepartmentTimeRequirement
+#    department: CMMilitaryPolice
+#    time: 18000 # 5 hours
+# ND end edit 
   ranks:
     RMCRankCaptain: []
   weight: 5
