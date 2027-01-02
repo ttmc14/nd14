@@ -27,9 +27,9 @@ humanoid-profile-editor-preferred-squad-label = Приоритет отряда:
 humanoid-profile-editor-preferred-armor-label = Приоритет брони:
 humanoid-profile-editor-enable-playtime-perks = Включить перки по времени:
 humanoid-profile-editor-xeno-prefix = Ксено префикс:
-humanoid-profile-editor-xeno-prefix-tooltip = 2 буквы, или 3 если вы наиграли 124 часа на ксено ролях.
+humanoid-profile-editor-xeno-prefix-tooltip = До 3 букв без ограничений по времени.
 humanoid-profile-editor-xeno-postfix = Ксено постфикс:
-humanoid-profile-editor-xeno-postfix-tooltip = 1 буква если вы наиграли 24 часа на ксено ролях. 2 буквы или 1 буква и 1 цифра если вы наиграли 300 часов на ксено ролях.
+humanoid-profile-editor-xeno-postfix-tooltip = До 3 букв без ограничений по времени. До 6 букв, если наиграно более 500 часов на ролях ксеноморфов.
 
 humanoid-profile-editor-rank-auto = Авто
 

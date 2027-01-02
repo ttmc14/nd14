@@ -21,9 +21,8 @@ public abstract partial class SharedXenoNameSystem : EntitySystem
 
     private const string DefaultPrefix = "XX";
 
-    private TimeSpan _xenoPrefixThreeTime;
-    private TimeSpan _xenoPostfixTime;
-    private TimeSpan _xenoPostfixTwoTime;
+    /// ND14 edit: 6 letters postfix for 500 hours
+    private TimeSpan _xenoPostfixSixTime;
 
     public override void Initialize()
     {
@@ -35,16 +34,8 @@ public abstract partial class SharedXenoNameSystem : EntitySystem
         SubscribeLocalEvent<XenoNameComponent, RMCGetFixedIdentityEvent>(OnGetFixedIdentity);
 
         Subs.CVar(_config,
-            RMCCVars.RMCPlaytimeXenoPrefixThreeTimeHours,
-            v => _xenoPrefixThreeTime = TimeSpan.FromHours(v),
-            true);
-        Subs.CVar(_config,
-            RMCCVars.RMCPlaytimeXenoPostfixTimeHours,
-            v => _xenoPostfixTime = TimeSpan.FromHours(v),
-            true);
-        Subs.CVar(_config,
-            RMCCVars.RMCPlaytimeXenoPostfixTwoTimeHours,
-            v => _xenoPostfixTwoTime = TimeSpan.FromHours(v),
+            RMCCVars.RMCPlaytimeXenoPostfixSixTimeHours,
+            v => _xenoPostfixSixTime = TimeSpan.FromHours(v),
             true);
     }
 
@@ -140,26 +131,21 @@ public abstract partial class SharedXenoNameSystem : EntitySystem
 
     public int GetMaxXenoPrefixLength(ICommonSession player)
     {
-        return GetXenoPlaytime(player) < _xenoPrefixThreeTime ? 2 : 3;
+        /// ND14 edit: 3 letters free
+        return 3;
     }
 
     public int GetMaxXenoPostfixLength(ICommonSession player)
     {
         var time = GetXenoPlaytime(player);
 
-        if (time > _xenoPostfixTime)
-            return 2;
-
-        return 0;
+        /// ND14 edit: 3 letters or 6 for 500 hours
+        return time > _xenoPostfixSixTime ? 6 : 3;
     }
 
     public bool AllowPostfixLetterEnding(ICommonSession player)
     {
-        var time = GetXenoPlaytime(player);
-
-        if (time <= _xenoPostfixTwoTime)
-            return false;
-
+        /// ND14 edit: postfix free
         return true;
     }
 

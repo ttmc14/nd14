@@ -822,17 +822,11 @@ namespace Content.Shared.Preferences
 
             XenoPrefix = ValidateXenoName(XenoPrefix, false);
 
-            if (XenoPrefix.Length > 2)
-            {
-                XenoPostfix = string.Empty;
-            }
-            else
-            {
-                if (XenoPostfix.Length > postfixMax)
-                    XenoPostfix = XenoPostfix[..postfixMax];
+            /// ND14 edit: pre-post fix free, 6 not
+            if (XenoPostfix.Length > postfixMax)
+                XenoPostfix = XenoPostfix[..postfixMax];
 
-                XenoPostfix = ValidateXenoName(XenoPostfix, true, !xenoName.AllowPostfixLetterEnding(session));
-            }
+            XenoPostfix = ValidateXenoName(XenoPostfix, true, !xenoName.AllowPostfixLetterEnding(session));
         }
 
         /// <summary>

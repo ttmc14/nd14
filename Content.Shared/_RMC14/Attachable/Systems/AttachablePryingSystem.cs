@@ -28,7 +28,7 @@ public sealed partial class AttachablePryingSystem : EntitySystem
                 var tool = EnsureComp<ToolComponent>(args.Holder);
 #pragma warning disable RA0002
                 prying.SpeedModifier = 0.5f;
-                tool.Qualities.Add("DoorPrying");
+                tool.Qualities.Add("Prying"); /// ND14 Edit | Before : "DoorPrying"
                 tool.UseSound = new SoundPathSpecifier("/Audio/Items/crowbar.ogg");
 #pragma warning restore RA0002
 
