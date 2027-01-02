@@ -1,0 +1,109 @@
+- type: entity
+  parent: [ CMBaseWeaponRifle, RMCBaseWeaponMagazineVisuals ]
+  name: Винтовка АТ-79
+  id: NDWeaponRifleAT79
+  description: Винтовка АТ-79 была разработан конструкторским бюро №85 в 79 году. Преимуществом винтовки стала скорострельной и дальность стрельбы. В армии полюбили за боевые характеристики и обширность его применения.
+  components:
+  - type: Sprite
+    sprite: _RMC14/Objects/Weapons/Guns/Rifles/type71.rsi
+    layers:
+      - state: base
+        map: [ "enum.GunVisualLayers.Base" ]
+      - state: mag-0
+        map: [ "enum.GunVisualLayers.Mag" ]
+  - type: Clothing
+    sprite: _RMC14/Objects/Weapons/Guns/Rifles/type71.rsi
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot
+      gun_chamber: !type:ContainerSlot
+  - type: Gun
+    shotsPerBurst: 4
+    selectedMode: FullAuto
+    availableModes:
+      - SemiAuto
+      - Burst
+      - FullAuto
+    soundGunshot:
+      collection: RMCType71Shoot
+  - type: RMCSelectiveFire
+    baseFireModes:
+      - SemiAuto
+      - Burst
+      - FullAuto
+    recoilUnwielded: 3
+    scatterWielded: 6
+    scatterUnwielded: 14
+    baseFireRate: 2.8
+    burstScatterMult: 1
+    modifiers:
+      Burst:
+        fireDelay: 0.2331
+  - type: RMCWeaponAccuracy
+    accuracyMultiplier: 1.2
+    accuracyMultiplierUnwielded: 0.65
+  - type: RMCWeaponDamageFalloff
+    falloffMultiplier: 0
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        insertSound: /Audio/_RMC14/Weapons/Guns/Reload/m41_reload.ogg
+        ejectSound: /Audio/_RMC14/Weapons/Guns/Reload/m41_unload.ogg
+        priority: 2
+        whitelist:
+          tags:
+            - RMCMagazineRifleType71
+            - RMCMagazineRifleType71AP
+            - RMCMagazineRifleType71HEAP
+        startingItem: RMCMagazineRifleType71
+  - type: GunDamageModifier
+    multiplier: 1
+  - type: AttachableHolder
+    slots:
+      rmc-aslot-barrel:
+        whitelist:
+          tags:
+            - RMCAttachmentBarrelCharger
+            - RMCAttachmentExtendedBarrel
+            - RMCAttachmentExtendedCompensator
+            - RMCAttachmentSuppressor
+            - RMCM5Bayonet
+            - RMCAttachmentBarrelCharger
+      rmc-aslot-rail:
+        whitelist:
+          tags:
+            - RMCAttachmentRailFlashlight
+            - RMCAttachmentMagneticHarness
+            - RMCAttachmentS5RedDotSight
+            - RMCAttachmentS6ReflexSight
+            - RMCAttachmentB8SmartScope
+            - RMCAttachmentS84xTelescopicScope
+            - RMCAttachmentS42xTelescopicMiniscope
+      rmc-aslot-stock:
+        locked: true
+        startingAttachable: RMCAttachmentType71Stock
+        whitelist:
+          tags:
+            - RMCAttachmentType71Stock
+      rmc-aslot-underbarrel:
+        whitelist:
+          tags:
+            - RMCAttachmentFlashlightGrip
+            - RMCAttachmentLaserSight
+            - RMCAttachmentVerticalGrip
+            - RMCAttachmentExtinguisher
+            - RMCAttachmentFlamer
+            - RMCAttachmentBipod
+            - RMCAttachmentBurstFireAssembly
+  - type: AttachableHolderVisuals
+    offsets:
+      rmc-aslot-barrel: 0.75, -0.03125
+      rmc-aslot-rail: -0.03125, 0.185
+      rmc-aslot-stock: -0.5625, -0.03125
+      rmc-aslot-underbarrel: 0.34375, -0.34375
+  - type: ItemCamouflage
+    camouflageVariations: { }
+  - type: Tag
+    tags:
+      - NDWeaponRifleAT79

@@ -1,0 +1,48 @@
+# SPP
+- type: entity
+  parent: SquadBase
+  id: NDSquadSPPVZ1
+  name: 1 взвод
+  components:
+  - type: SquadTeam
+    roundStart: false
+    color: "#d60d0d"
+    radio: NDVZ1SPP
+    accessLevels:
+    - RMCAccessSPPSeniorLead
+    minimapBackground:
+      sprite: /Textures/_RMC14/Interface/map_blips.rsi
+      state: background_spp_alpha
+    group: SPPDoz
+
+- type: entity
+  parent: SquadBase
+  id: NDSquadSSPVZ2
+  name: 2 взвод
+  components:
+  - type: SquadTeam
+    roundStart: false
+    color: "#f7f011"
+    radio: NDVZ2SPP
+    accessLevels:
+    - RMCAccessSPPSeniorLead
+    minimapBackground:
+      sprite: /Textures/_RMC14/Interface/map_blips.rsi
+      state: background_spp_bravo
+    group: SPPDoz
+
+- type: entity
+  parent: SquadBase
+  id: NDSquadSPPVZ3
+  name: 3 взвод
+  components:
+  - type: SquadTeam
+    roundStart: false
+    color: "#0f3b0b"
+    radio: NDVZ3SPP
+    accessLevels:
+    - RMCAccessSPPSeniorLead
+    minimapBackground:
+      sprite: /Textures/_RMC14/Interface/map_blips.rsi
+      state: background_spp_delta
+    group: SPPDoz

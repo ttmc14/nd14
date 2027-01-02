@@ -1,0 +1,103 @@
+- type: entity
+  parent: RMCBaseWeaponLMG
+  name: ПКМ-23
+  id: NDWeaponLMGQPCM23
+  description: ПКМ-23 был разработан по заказу Министерства обороны СПН в 69-м году Опытно-конструкторским бюро имени Владимира Виста совместно с Конструкторским бюро №38. Данное оружие создано для поражения живой силы противника и обеспечения огневого подавления.
+  components:
+  - type: Sprite
+    sprite: /_ND/Objects/Weapons/Guns/LMGs/pcm-23.rsi/pcm-23_inhands.rsi
+    layers:
+    - state: base
+      sprite: /_ND/Objects/Weapons/Guns/LMGs/pcm-23.rsi/pcm-23_icon.rsi
+    - state: bolt-open
+      sprite: /_ND/Objects/Weapons/Guns/LMGs/pcm-23.rsi/pcm-23_icon.rsi
+      map: [ "enum.GunVisualLayers.Base" ]
+    - state: mag-0
+      sprite: /_ND/Objects/Weapons/Guns/LMGs/pcm-23.rsi/pcm-23_icon.rsi
+      map: [ "enum.GunVisualLayers.Mag" ]
+    - state: cover-closed
+      sprite: /_ND/Objects/Weapons/Guns/LMGs/pcm-23.rsi/pcm-23_icon.rsi
+  - type: Clothing
+    sprite: /_ND/Objects/Weapons/Guns/LMGs/pcm-23.rsi/pcm-23_inhands.rsi
+  - type: Tag
+    tags:
+    - RMCWeaponLMGQYJ72
+  - type: ContainerContainer
+    containers:
+      gun_magazine: !type:ContainerSlot
+      gun_chamber: !type:ContainerSlot
+  - type: Gun
+    shotsPerBurst: 6
+    selectedMode: FullAuto
+    availableModes:
+    - SemiAuto
+    - Burst
+    - FullAuto
+    soundGunshot:
+      path: /Audio/_RMC14/Weapons/Guns/Gunshots/gun_m60.ogg
+      params:
+        volume: -4
+    soundEmpty:
+      path: /Audio/Weapons/Guns/Empty/lmg_empty.ogg
+  - type: RMCSelectiveFire
+    baseFireModes:
+    - SemiAuto
+    - Burst
+    - FullAuto
+    recoilWielded: 0
+    recoilUnwielded: 0
+    scatterWielded: 1
+    scatterUnwielded: 1
+    baseFireRate: 3
+    burstScatterMult: 3
+    modifiers:
+      Burst:
+        fireDelay: 0.35
+        maxScatterModifier: 10
+        shotsToMaxScatter: 6
+      FullAuto:
+        fireDelay: 0.01
+        maxScatterModifier: 3
+        shotsToMaxScatter: 6
+  - type: ItemSlots
+    slots:
+      gun_magazine:
+        name: Magazine
+        startingItem: RMCMagazineLMGQYJ72
+        insertSound: /Audio/_RMC14/Weapons/Guns/Reload/m41_reload.ogg
+        ejectSound: /Audio/_RMC14/Weapons/Guns/Reload/m41_unload.ogg
+        priority: 2
+        whitelist:
+          tags:
+          - RMCMagazineLMGQYJ72
+  - type: GunDamageModifier
+    multiplier: 1
+  # - type: UniqueAction
+  # - type: BreechLoaded
+  #   needOpenClose: false
+  # - type: Appearance
+  # - type: GenericVisualizer
+  #   visuals:
+  #     enum.BreechVisuals.Open:
+  #       enum.BreechVisuals.Open:
+  #         True: { state: cover-open }
+  #         False: { state: cover-closed }
+  - type: AttachableHolder
+    slots:
+      rmc-aslot-rail:
+        whitelist:
+          tags:
+          - RMCAttachmentRailFlashlight
+          - RMCAttachmentS6ReflexSight
+          - RMCAttachmentB8SmartScope
+      rmc-aslot-underbarrel:
+        startingAttachable: RMCAttachmentBipod
+        whitelist:
+          tags:
+          - RMCAttachmentBipod
+  - type: AttachableHolderVisuals
+    offsets:
+      rmc-aslot-underbarrel: 0.418, -0.283
+  - type: Wieldable
+  - type: GunRequiresWield
+  - type: RMCMagneticItem

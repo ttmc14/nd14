@@ -1,0 +1,20 @@
+# SPP
+- type: entity
+  parent: RMCOverwatchConsole
+  id: NDOverwatchConsoleSPP
+  name: Пульт оперативного штабного управления
+  description: Компьютер для отдачи приказам взводам и отделениям включенные в систему "Сетка-2.5"
+  suffix: SPP, NDSquadSPPVZ1, NDSquadSPPVZ2, NDSquadSPPVZ3
+  components:
+  - type: OverwatchConsole
+    canOrbitalBombardment: false
+    group: SPP, NDSquadSPPVZ1, NDSquadSPPVZ2, NDSquadSPPVZ3
+
+- type: entity
+  parent: NDOverwatchConsoleSPP
+  id: NDOverwatchConsoleSPPRotating
+  suffix: SPP, NDSquadSPPVZ1, NDSquadSPPVZ2, NDSquadSPPVZ3, Rotating
+  components:
+  - type: Sprite
+    overrideDir: South
+    enableOverrideDir: false

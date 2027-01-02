@@ -1,0 +1,38 @@
+- type: entity
+  parent: CMEncryptionKey
+  id: NDEncryptionKeySPPVz1
+  name: Ключ шифрования первого взвода
+  description: Похоже, над данным ключом шифрования очень долго работала служба ЗГТ, надеюсь, он не попадёт в плохие руки.
+  components:
+  - type: EncryptionKey
+    channels:
+    - NDVZ1SPP
+    defaultChannel: NDVZ1SPP
+  - type: Sprite
+    state: upp_key
+
+- type: entity
+  parent: CMEncryptionKey
+  id: NDEncryptionKeySPPVz2
+  name: Ключ шифрования второго взвода
+  description: Похоже, над данным ключом шифрования очень долго работала служба ЗГТ, надеюсь, он не попадёт в плохие руки.
+  components:
+  - type: EncryptionKey
+    channels:
+    - NDVZ2SPP
+    defaultChannel: NDVZ2SPP
+  - type: Sprite
+    state: upp_key
+
+- type: entity
+  parent: CMEncryptionKey
+  id: NDEncryptionKeySPPVz3
+  name: Ключ шифрования третьего взвода
+  description: Похоже, над данным ключом шифрования очень долго работала служба ЗГТ, надеюсь, он не попадёт в плохие руки.
+  components:
+  - type: EncryptionKey
+    channels:
+    - NDVZ3SPP
+    defaultChannel: NDVZ3SPP
+  - type: Sprite
+    state: upp_key

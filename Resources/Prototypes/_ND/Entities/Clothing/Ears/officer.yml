@@ -1,0 +1,25 @@
+- type: entity
+  parent: NDHeadsetSPPCommand
+  id: RMCHeadsetSPPCMDDoz
+  name: ГСШ-05К
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - NDEncryptionKeySPPVz1
+      - NDEncryptionKeySPPVz2
+      - NDEncryptionKeySPPVz3
+      - RMCEncryptionKeySPP
+      - NDEncryptionKeySPPCommand
+
+- type: entity
+  abstract: true
+  parent: RMCHeadsetIconsSPP
+  id: NDHeadsetSPPCommand
+  components:
+  - type: GrantSquadLeaderTracker
+    defaultMode: NDCompanyCommanderSPP
+    trackerModes:
+    - NDCompanyCommanderSPP
+    - NDDeputyCompanyCommanderSPP
+  - type: GrantTacMapAlert

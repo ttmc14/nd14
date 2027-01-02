@@ -1,0 +1,101 @@
+- type: entity
+  parent: NDHeadsetSPPVZ1_
+  id: NDHeadsetSPPVZ1
+  name: ГСШ-05
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - NDEncryptionKeySPPVz1
+      - RMCEncryptionKeySPP
+
+- type: entity
+  abstract: true
+  parent: RMCHeadsetIconsSPP
+  id: NDHeadsetSPPVZ1_
+  components:
+  - type: GrantSquadLeaderTracker
+    defaultMode: NDSlVz1SPP
+    trackerModes:
+    - NDSlVz1SPP
+  - type: GrantTacMapAlert
+
+- type: entity
+  parent: NDHeadsetSPPVZ1_
+  id: NDHeadsetSPPVZ2
+  name: ГСШ-05
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - NDEncryptionKeySPPVz2
+      - RMCEncryptionKeySPP
+
+- type: entity
+  abstract: true
+  parent: RMCHeadsetIconsSPP
+  id: NDHeadsetSPPVZ1_
+  components:
+  - type: GrantSquadLeaderTracker
+    defaultMode: NDSlVz2SPP
+    trackerModes:
+    - NDSlVz2SPP
+  - type: GrantTacMapAlert
+
+- type: entity
+  parent: NDHeadsetSPPVZ1_
+  id: NDHeadsetSPPVZ3
+  name: ГСШ-05
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - NDEncryptionKeySPPVz3
+      - RMCEncryptionKeySPP
+
+- type: entity
+  abstract: true
+  parent: RMCHeadsetIconsSPP
+  id: NDHeadsetSPPVZ1_
+  components:
+  - type: GrantSquadLeaderTracker
+    defaultMode: NDSlVz3SPP
+    trackerModes:
+    - NDSlVz3SPP
+  - type: GrantTacMapAlert
+
+- type: entity
+  parent: NDHeadsetSPPCommand
+  id: NDHeadsetSPPVZ1Command
+  name: ГСШ-05К
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - NDEncryptionKeySPPVz1
+      - RMCEncryptionKeySPP
+      - NDEncryptionKeySPPCommand
+
+- type: entity
+  parent: NDHeadsetSPPCommand
+  id: NDHeadsetSPPVZ2Command
+  name: ГСШ-05К
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - NDEncryptionKeySPPVz2
+      - RMCEncryptionKeySPP
+      - NDEncryptionKeySPPCommand
+
+- type: entity
+  parent: NDHeadsetSPPCommand
+  id: NDHeadsetSPPVZ3Command
+  name: ГСШ-05К
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - NDEncryptionKeySPPVz3
+      - RMCEncryptionKeySPP
+      - NDEncryptionKeySPPCommand
