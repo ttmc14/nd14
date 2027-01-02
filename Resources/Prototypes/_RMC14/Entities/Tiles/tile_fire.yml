@@ -68,6 +68,11 @@
     decalTag: burnt
     tileLimit: 3
   - type: BlockWeeds
+# ND14 Edit
+  - type: RMCNightVisionVisible
+    transparency : 0.5
+    priority: -1
+# ND14 edit end
 
 - type: entity
   parent: RMCTileFire
