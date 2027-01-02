@@ -239,9 +239,6 @@
     tags:
     - Scabbard
     - RMCShotgunScabbard
-# ND14 edit
-  - type: ClothingIgnoreBlockBackpack
-# ND14 edit
 
 - type: entity
   parent: RMCScabbardShotgun

@@ -72,6 +72,8 @@
       entries:
       - id: RMCScabbardMacheteSGFilled
         points: 15
+      - id: NDScabbardShotgunSG # ND edit
+        points: 30 # ND edit
       - id: RMCPouchFuelTank
         points: 5
       - id: RMCPouchGeneralLarge
