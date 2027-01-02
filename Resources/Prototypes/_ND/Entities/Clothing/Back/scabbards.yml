@@ -1,0 +1,42 @@
+- type: entity
+  parent: RMCScabbardBase
+  id: NDScabbardShotgunSG
+  name: обвязка-чехол M56A2
+  description: Чехол, присоединяемый к боевой обвязке M56A2, для транспортировки дробовиков. Инженеры долго ломали голову над тем, как компактно и удобно разместить дробовик за вашей спиной.
+  components:
+  - type: Sprite
+    sprite: _ND/Objects/Clothing/Back/Scabbards/shotgunSG.rsi
+    state: sheath
+  - type: Clothing
+    sprite: _ND/Objects/Clothing/Back/Scabbards/shotgunSG.rsi
+    quickEquip: false
+    slots:
+    - back
+  - type: ItemSlots
+    slots:
+      item:
+        name: Shotgun
+        insertVerbText: sheath-insert-verb
+        ejectVerbText: sheath-eject-verb
+        insertSound: /Audio/_RMC14/Weapons/Guns/gun_rifle_draw.ogg
+        ejectSound: /Audio/_RMC14/Weapons/Guns/gun_rifle_draw.ogg
+        whitelist:
+          tags:
+          - RMCWeaponShotgun
+  - type: ClothingIgnoreBlockBackpack
+  - type: ClothingRequireEquipped
+    handsValid: true
+    whitelist:
+      components:
+      - SmartGun
+  - type: RMCMagneticItemReceiver
+  - type: ItemMapper
+    mapLayers:
+      sheath-shotgun:
+        whitelist:
+          tags:
+          - RMCWeaponShotgun
+  - type: Tag
+    tags:
+    - Scabbard
+    - RMCShotgunScabbard
