@@ -275,7 +275,9 @@
   - type: Explosive
     maxIntensity: 97
     intensitySlope: 2.1
-    totalIntensity: 466
+# ND14 edit
+    totalIntensity: 202
+# ND14 edit end
     deleteAfterExplosion: false
   - type: ProjectileGrenade
     fillPrototype: CMProjectileShrapnel
